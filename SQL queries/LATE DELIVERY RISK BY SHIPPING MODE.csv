@@ -1,0 +1,5 @@
+shipping_mode	total_orders	late_pct	avg_actual_days	avg_scheduled_days
+First Class	13	100	2	1
+Second Class	101	85.15	4.24	2
+Same Day	6	50	0.67	0
+Standard Class	224	34.38	4	4

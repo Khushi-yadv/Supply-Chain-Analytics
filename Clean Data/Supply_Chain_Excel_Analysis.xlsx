@@ -1,0 +1,801 @@
+order_id	order_region	shipping_mode	category_name	customer_segment	order_item_quantity	sales	order_profit_per_order	late_delivery_risk	shipping_delay_days
+31299	West of USA 	Standard Class	Water Sports	Consumer	1	199.9900055	11.09000015	1	1
+61023	Central America	First Class	Women's Apparel	Consumer	5	250	9.800000191	1	1
+111	Central America	Standard Class	Indoor/Outdoor Games	Corporate	5	249.8999939	117.5500031	0	-2
+50699	Southern Africa	Standard Class	Camping & Hiking	Consumer	1	299.980011	118.4300003	1	1
+56606	Caribbean	Standard Class	Shop By Sport	Consumer	3	119.9700012	-21.59000015	0	-2
+40074	US Center 	Standard Class	Indoor/Outdoor Games	Consumer	4	199.9199982	-16.38999939	1	1
+16610	Southern Europe	Standard Class	Fishing	Corporate	1	399.980011	83.19999695	1	2
+48131	East Africa	Standard Class	Cardio Equipment	Consumer	3	299.9700012	99.08999634	0	-2
+53220	Central America	Standard Class	Women's Apparel	Consumer	2	100	30	1	2
+55478	Central America	Standard Class	Shop By Sport	Corporate	3	119.9700012	54.63000107	0	0
+9977	Central America	Standard Class	Women's Apparel	Corporate	3	150	72.02999878	0	-1
+26905	Southeast Asia	Standard Class	Water Sports	Consumer	1	199.9900055	-38.25	1	2
+16725	Northern Europe	Second Class	Men's Footwear	Corporate	1	129.9900055	14.30000019	1	4
+11381	Western Europe	Standard Class	Boxing & MMA	Consumer	5	274.8500061	75.93000031	0	-2
+13114	Western Europe	Second Class	Women's Apparel	Corporate	5	250	68.87999725	1	3
+29369	Oceania	Same Day	Camping & Hiking	Consumer	1	299.980011	-50.75999832	1	1
+23503	Southeast Asia	First Class	Cardio Equipment	Consumer	3	299.9700012	142.5500031	1	1
+33038	East of USA	Second Class	Water Sports	Consumer	1	199.9900055	-8.550000191	1	2
+66458	Southern Europe	Standard Class	Fishing	Consumer	1	399.980011	28.15999985	0	0
+76021	Oceania	Second Class	Toys	Home Office	1	11.53999996	5.090000153	0	0
+61893	Southern Europe	Standard Class	Water Sports	Home Office	1	199.9900055	-7.519999981	0	0
+6348	Central America	Second Class	Men's Footwear	Consumer	1	129.9900055	38.45000076	1	2
+65629	Western Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	-23.40999985	1	1
+9770	Caribbean	First Class	Fishing	Home Office	1	399.980011	124.7900009	1	1
+35472	West of USA 	Standard Class	Cleats	Corporate	3	179.9700012	71.90000153	0	-1
+25259	Southeast Asia	Standard Class	Women's Apparel	Corporate	1	50	4.690000057	1	1
+13767	Southern Europe	First Class	Men's Footwear	Home Office	1	129.9900055	6.239999771	1	1
+55013	Central America	Second Class	Camping & Hiking	Consumer	1	299.980011	145.5200043	1	2
+25369	Southeast Asia	First Class	Men's Footwear	Consumer	1	129.9900055	-29.37999916	1	1
+58966	Central America	Standard Class	Fishing	Corporate	1	399.980011	167.0299988	0	-2
+27529	Oceania	Standard Class	Camping & Hiking	Consumer	1	299.980011	50.09999847	1	1
+28824	South Asia	Standard Class	Fishing	Consumer	1	399.980011	-66.40000153	1	1
+13184	Southern Europe	Standard Class	Camping & Hiking	Consumer	1	299.980011	15.25	1	1
+40664	East of USA	First Class	Women's Apparel	Corporate	5	250	-5.809999943	1	1
+61778	Western Europe	Same Day	Water Sports	Consumer	1	199.9900055	50.95999908	1	1
+42149	Canada	First Class	Electronics	Corporate	1	47.99000168	14.18999958	1	1
+2358	Caribbean	Standard Class	Fishing	Home Office	1	399.980011	118.9899979	0	0
+39387	West of USA 	First Class	Indoor/Outdoor Games	Corporate	3	149.9400024	68.37000275	1	1
+9802	Central America	First Class	Girls' Apparel	Consumer	4	120	15	1	1
+58662	South America	Standard Class	Fishing	Corporate	1	399.980011	57.79999924	0	-1
+59307	Central America	Second Class	Fishing	Corporate	1	399.980011	0	1	1
+56101	Central America	Standard Class	Men's Footwear	Consumer	1	129.9900055	36.02999878	0	-2
+43976	Southern Africa	Standard Class	Shop By Sport	Home Office	2	79.98000336	21.59000015	0	-2
+15716	Northern Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	33.93000031	0	-2
+24425	Southeast Asia	Standard Class	Indoor/Outdoor Games	Consumer	3	149.9400024	58.70000076	1	2
+8839	South America	Standard Class	Indoor/Outdoor Games	Consumer	2	99.95999908	24.37000084	1	1
+56666	Central America	Standard Class	Fishing	Corporate	1	399.980011	87.12000275	0	-2
+68001	Southern Europe	Standard Class	Camping & Hiking	Consumer	1	299.980011	17.01000023	0	-2
+18807	Western Europe	Standard Class	Women's Apparel	Home Office	5	250	63.75	0	-1
+13800	Western Europe	Second Class	Water Sports	Corporate	1	199.9900055	28.70000076	1	4
+36893	East of USA	Second Class	Girls' Apparel	Corporate	5	150	33.20999908	1	2
+53805	Central America	Standard Class	Electronics	Consumer	2	89.98000336	42.29000092	1	2
+19953	Western Europe	Standard Class	Fishing	Consumer	1	399.980011	105.8300018	0	0
+4605	Central America	Standard Class	Women's Apparel	Corporate	5	250	18.37999916	1	2
+67997	Western Europe	Second Class	Water Sports	Corporate	1	199.9900055	53.20999908	1	1
+50600	East Africa	First Class	Women's Apparel	Home Office	2	100	19.57999992	1	1
+40167	West of USA 	Second Class	Fishing	Consumer	1	399.980011	57.11999893	1	1
+15296	Southern Europe	First Class	Shop By Sport	Corporate	2	79.98000336	20.59000015	1	1
+43859	West Asia	Standard Class	Water Sports	Consumer	1	199.9900055	58.09999847	1	1
+41448	South Asia	Standard Class	Indoor/Outdoor Games	Consumer	1	49.97999954	-5.25	0	0
+54745	Central America	First Class	Indoor/Outdoor Games	Home Office	4	199.9199982	-100.0100021	1	1
+70961	Western Europe	Second Class	Consumer Electronics	Consumer	1	252.8800049	43.72000122	0	0
+21258	Eastern Asia	Standard Class	Water Sports	Consumer	1	199.9900055	66.5	0	0
+32759	US Center 	Standard Class	Men's Footwear	Corporate	1	129.9900055	30.20999908	1	1
+37464	US Center 	Second Class	Cleats	Consumer	2	119.9800034	-2.519999981	1	3
+16747	Western Europe	First Class	Water Sports	Corporate	1	199.9900055	59.15000153	1	1
+23486	Oceania	Standard Class	Men's Footwear	Consumer	1	129.9900055	-5.559999943	0	-2
+16656	Western Europe	Standard Class	Cardio Equipment	Corporate	5	499.9500122	174.9799957	0	-2
+26836	Oceania	First Class	Indoor/Outdoor Games	Consumer	2	99.95999908	4.800000191	1	1
+15122	Southern Europe	First Class	Men's Footwear	Consumer	1	129.9900055	9.380000114	1	1
+37472	South of  USA 	Standard Class	Cleats	Home Office	4	239.9600067	-499.1199951	0	-1
+50526	Eastern Europe	First Class	Indoor/Outdoor Games	Consumer	2	99.95999908	3.369999886	1	1
+8364	Caribbean	Second Class	Girls' Apparel	Corporate	1	25	10.68999958	1	3
+74651	Oceania	Standard Class	Consumer Electronics	Consumer	1	252.8800049	7.210000038	0	-2
+75970	Oceania	Standard Class	Toys	Consumer	1	11.53999996	1.409999967	1	2
+15004	Southern Europe	Standard Class	Cleats	Corporate	5	299.9500122	2.880000114	1	1
+3869	Central America	Standard Class	Men's Footwear	Consumer	1	129.9900055	58.02999878	1	1
+49896	Central Africa	Standard Class	Fishing	Consumer	1	399.980011	118.7900009	0	-2
+24903	Eastern Asia	Standard Class	Cardio Equipment	Consumer	5	499.9500122	128.3200073	0	0
+41292	Central Africa	Second Class	Cleats	Corporate	5	299.9500122	111.1299973	1	1
+33567	South of  USA 	Standard Class	Camping & Hiking	Home Office	1	299.980011	30.51000023	0	-1
+25898	Oceania	First Class	Men's Footwear	Home Office	1	129.9900055	-39	1	1
+26582	Oceania	Standard Class	Cardio Equipment	Corporate	4	399.9599915	-7.920000076	0	-1
+51233	Central Asia	Second Class	Cleats	Corporate	4	239.9600067	79.26999664	1	2
+53509	Central America	Standard Class	Camping & Hiking	Consumer	1	299.980011	15.86999989	1	1
+47295	West Asia	First Class	Water Sports	Corporate	1	199.9900055	-4.400000095	1	1
+30200	South Asia	Standard Class	Cleats	Corporate	5	299.9500122	124.1800003	1	2
+3166	Caribbean	Standard Class	Men's Footwear	Corporate	1	129.9900055	34.3199997	0	-2
+2087	South America	Second Class	Men's Footwear	Home Office	1	129.9900055	57.40000153	1	1
+11920	Western Europe	Standard Class	Indoor/Outdoor Games	Consumer	2	99.95999908	22.87000084	1	2
+22135	Eastern Asia	Standard Class	Boxing & MMA	Corporate	4	219.8800049	32.88000107	1	2
+23303	Southeast Asia	Standard Class	Women's Apparel	Consumer	4	200	22.37000084	0	0
+43507	West Africa	Second Class	Fishing	Consumer	1	399.980011	41.40000153	1	1
+40097	US Center 	Standard Class	Water Sports	Consumer	1	199.9900055	63.88000107	0	-1
+16011	Southern Europe	Standard Class	Indoor/Outdoor Games	Home Office	2	99.95999908	27.29000092	0	-2
+13389	Northern Europe	First Class	Men's Footwear	Home Office	1	129.9900055	12.93000031	1	1
+6658	Central America	Second Class	Cleats	Consumer	4	239.9600067	20.69000053	1	2
+3474	South America	First Class	Women's Apparel	Consumer	2	100	7.28000021	1	1
+61328	South America	Standard Class	Camping & Hiking	Home Office	1	299.980011	136.7599945	0	0
+43462	Eastern Europe	Standard Class	Girls' Apparel	Consumer	2	50	12.52000046	0	-1
+46588	West Africa	First Class	Cleats	Home Office	2	119.9800034	29.25	1	1
+55942	Central America	Second Class	Fishing	Consumer	1	399.980011	167.0299988	1	1
+13056	Northern Europe	Standard Class	Indoor/Outdoor Games	Corporate	3	149.9400024	58.47999954	0	-2
+23279	Eastern Asia	Second Class	Water Sports	Consumer	1	199.9900055	21	1	3
+15537	Southern Europe	Second Class	Indoor/Outdoor Games	Home Office	2	99.95999908	25.5	1	1
+2441	Central America	Second Class	Women's Apparel	Home Office	1	50	22.68000031	0	0
+10956	Western Europe	Second Class	Camping & Hiking	Corporate	1	299.980011	107.0599976	0	0
+53599	Central America	Standard Class	Water Sports	Consumer	1	199.9900055	91.13999939	1	1
+35811	South of  USA 	First Class	Fishing	Consumer	1	399.980011	38.40000153	1	1
+31941	East of USA	Same Day	Indoor/Outdoor Games	Corporate	5	249.8999939	113.8799973	0	0
+1900	Central America	First Class	Camping & Hiking	Corporate	1	299.980011	138.2299957	1	1
+70123	Western Europe	Standard Class	Children's Clothing	Consumer	1	357.1000061	98.37999725	0	0
+72136	Southeast Asia	Standard Class	Health and Beauty	Consumer	1	293.0400085	34.36999893	0	-2
+6260	Central America	First Class	Women's Apparel	Consumer	2	100	-234	1	1
+55461	Central America	Standard Class	Camping & Hiking	Corporate	1	299.980011	83.15000153	0	-2
+4139	Caribbean	Standard Class	Shop By Sport	Corporate	3	119.9700012	41.15000153	1	1
+33851	South of  USA 	Standard Class	Men's Footwear	Corporate	1	129.9900055	-24.70000076	0	-2
+8067	South America	Standard Class	Water Sports	Consumer	1	199.9900055	19.79999924	0	-1
+42603	East Africa	Second Class	Shop By Sport	Consumer	1	39.99000168	11.72000027	1	2
+65948	Southern Europe	Standard Class	Fishing	Consumer	1	399.980011	-16.51000023	0	0
+67819	Southern Europe	Same Day	Fishing	Consumer	1	399.980011	174.7899933	1	1
+20777	Southeast Asia	Standard Class	Men's Footwear	Corporate	1	129.9900055	28.07999992	0	-1
+53501	Central America	Second Class	Women's Apparel	Consumer	3	150	17.05999947	0	0
+16145	Western Europe	Standard Class	Shop By Sport	Corporate	4	159.9600067	54.86999893	1	2
+35617	West of USA 	Standard Class	Electronics	Corporate	2	89.98000336	4.940000057	0	-1
+61303	South America	Standard Class	Shop By Sport	Corporate	1	39.99000168	13.64999962	0	0
+12128	Western Europe	Same Day	Men's Footwear	Corporate	1	129.9900055	-263.230011	0	0
+31289	Oceania	First Class	Indoor/Outdoor Games	Corporate	4	199.9199982	70.47000122	1	1
+10164	South America	Second Class	Men's Footwear	Home Office	1	129.9900055	59.27999878	1	3
+11046	Western Europe	Same Day	Trade-In	Corporate	3	47.97000122	9.699999809	0	0
+20904	Oceania	Standard Class	Shop By Sport	Corporate	5	199.9499969	75.58000183	1	1
+14554	Western Europe	Standard Class	Men's Footwear	Home Office	1	129.9900055	-9.489999771	0	1
+75355	Eastern Asia	First Class	Music	Consumer	1	260.6499939	-22.02000046	1	1
+13512	Southern Europe	Same Day	Men's Footwear	Consumer	1	129.9900055	6.039999962	0	0
+18235	Western Europe	Standard Class	Girls' Apparel	Home Office	1	70	28.12999916	1	2
+42753	West Asia	Standard Class	Electronics	Home Office	1	31.98999977	9.18999958	0	0
+47075	Central Africa	Standard Class	Indoor/Outdoor Games	Corporate	2	99.95999908	41.74000168	1	2
+19612	Southern Europe	First Class	Men's Footwear	Consumer	1	129.9900055	-12.35000038	1	1
+32201	West of USA 	Standard Class	Cleats	Consumer	4	239.9600067	76.43000031	0	-2
+47891	West Asia	Second Class	Cardio Equipment	Consumer	3	299.9700012	56.24000168	0	0
+36108	East of USA	Standard Class	Water Sports	Corporate	1	199.9900055	-251.9900055	0	0
+24770	Southeast Asia	Standard Class	Women's Apparel	Consumer	2	100	-10.85000038	1	2
+3048	Central America	Same Day	Cleats	Consumer	5	299.9500122	125.2600021	0	0
+24075	Eastern Asia	Second Class	Shop By Sport	Consumer	4	159.9600067	67.5699997	1	4
+29570	Southeast Asia	Standard Class	Cardio Equipment	Home Office	5	499.9500122	89.44999695	1	2
+2453	Central America	Standard Class	Women's Apparel	Consumer	2	100	42.77000046	0	0
+21637	Eastern Asia	Standard Class	Cardio Equipment	Consumer	4	399.9599915	154.8600006	0	-1
+8056	Central America	Second Class	Cardio Equipment	Corporate	5	499.9500122	181.4799957	0	0
+3947	Central America	Same Day	Accessories	Consumer	3	74.97000122	32.0699997	1	1
+57531	South America	Standard Class	Camping & Hiking	Consumer	1	299.980011	105.5899963	0	-2
+71581	Western Europe	Standard Class	DVDs	Consumer	1	164.3800049	50.56000137	0	-2
+5872	Central America	Standard Class	Baseball & Softball	Consumer	1	59.99000168	-88.73000336	0	-1
+67351	Northern Europe	Standard Class	Camping & Hiking	Consumer	1	299.980011	-74.25	0	-2
+32291	South of  USA 	Standard Class	Camping & Hiking	Corporate	1	299.980011	72.54000092	0	-2
+58369	Central America	Standard Class	Fishing	Consumer	1	399.980011	184.2299957	1	1
+62789	Western Europe	Standard Class	Golf Gloves	Consumer	1	79.98999786	15.44999981	1	1
+10779	Western Europe	Standard Class	Girls' Apparel	Consumer	3	119.9700012	40.81000137	1	1
+56965	Central America	Standard Class	Indoor/Outdoor Games	Consumer	4	199.9199982	23.62000084	1	2
+44006	Southern Africa	Second Class	Camping & Hiking	Consumer	1	299.980011	121.9000015	0	0
+18750	Western Europe	Second Class	Cleats	Corporate	1	59.99000168	19.20000076	1	4
+62757	Western Europe	Second Class	Water Sports	Corporate	1	199.9900055	67.59999847	1	1
+5944	Central America	Same Day	Fishing	Home Office	1	399.980011	-19.20000076	1	1
+38671	West of USA 	Standard Class	Men's Footwear	Consumer	1	129.9900055	1.25	0	-2
+53288	Caribbean	Standard Class	Golf Gloves	Corporate	1	39.99000168	15.68000031	0	0
+67596	Northern Europe	Standard Class	Camping & Hiking	Home Office	1	299.980011	138.2299957	0	-2
+62132	Western Europe	Standard Class	Fishing	Corporate	1	399.980011	132.2899933	0	-1
+44423	North Africa	Standard Class	Golf Balls	Consumer	3	44.97000122	-1.600000024	0	0
+18293	Western Europe	First Class	Water Sports	Home Office	1	199.9900055	55.25	1	1
+27346	Eastern Asia	Standard Class	Camping & Hiking	Corporate	1	299.980011	85.79000092	0	-2
+31198	Oceania	First Class	Water Sports	Consumer	1	199.9900055	-131.1900024	1	1
+58889	Central America	First Class	Indoor/Outdoor Games	Consumer	1	49.97999954	-1.320000052	1	1
+41052	South of  USA 	Second Class	Camping & Hiking	Consumer	1	299.980011	141.7400055	1	1
+51621	Central America	Standard Class	Shop By Sport	Corporate	1	39.99000168	6.789999962	0	-2
+19636	Western Europe	Second Class	Women's Apparel	Consumer	2	100	30.86000061	0	0
+39120	East of USA	Second Class	Cleats	Consumer	1	59.99000168	-40.02000046	1	4
+13429	Northern Europe	Standard Class	Cardio Equipment	Consumer	3	299.9700012	18.70999908	1	1
+43939	Eastern Europe	Standard Class	Water Sports	Consumer	1	199.9900055	-39.97999954	1	1
+14168	Western Europe	Standard Class	Women's Apparel	Consumer	2	100	20.94000053	0	0
+64958	Western Europe	Standard Class	Cleats	Corporate	1	59.99000168	26.21999931	0	0
+29014	South Asia	Second Class	Indoor/Outdoor Games	Home Office	5	249.8999939	63.77000046	1	3
+9337	Central America	Second Class	Fishing	Consumer	1	399.980011	47.25	1	1
+16399	Western Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	32.95000076	1	1
+26634	South Asia	First Class	Cleats	Corporate	2	119.9800034	48.5699997	1	1
+13539	Western Europe	Standard Class	Indoor/Outdoor Games	Corporate	2	99.95999908	47.02000046	1	1
+42643	West Africa	Standard Class	Shop By Sport	Corporate	2	79.98000336	11.39999962	0	0
+14951	Western Europe	Standard Class	Cleats	Corporate	4	239.9600067	109.2799988	0	-2
+28910	South Asia	Second Class	Camping & Hiking	Home Office	1	299.980011	22.27000046	1	4
+42536	South Asia	Standard Class	Women's Apparel	Consumer	3	150	41.15999985	0	-2
+50408	West Asia	Standard Class	Indoor/Outdoor Games	Corporate	3	149.9400024	9.220000267	0	0
+28172	Eastern Asia	Standard Class	Cardio Equipment	Consumer	3	299.9700012	33.75	0	-1
+22619	Eastern Asia	Standard Class	Shop By Sport	Home Office	5	199.9499969	8.850000381	1	1
+17904	Southern Europe	Second Class	Water Sports	Consumer	1	199.9900055	12.47000027	1	3
+44840	West Asia	Standard Class	Cardio Equipment	Corporate	1	99.98999786	25.02000046	1	2
+16776	Northern Europe	Standard Class	Indoor/Outdoor Games	Corporate	3	149.9400024	57.93999863	0	-2
+62135	Southern Europe	Standard Class	Shop By Sport	Consumer	3	119.9700012	29.38999939	1	2
+31865	West of USA 	Standard Class	Men's Footwear	Consumer	1	129.9900055	-199.4700012	1	2
+19330	Western Europe	Standard Class	Camping & Hiking	Home Office	1	299.980011	87.11000061	1	2
+38780	East of USA	Second Class	Women's Apparel	Consumer	3	150	58.52000046	1	4
+39011	West of USA 	Standard Class	Camping & Hiking	Consumer	1	299.980011	78.55999756	0	-2
+48969	West Asia	Same Day	Indoor/Outdoor Games	Consumer	3	149.9400024	38.97999954	1	1
+12456	Southern Europe	First Class	Cleats	Corporate	4	239.9600067	53.75	1	1
+5643	Central America	Second Class	Accessories	Home Office	3	74.97000122	34.86000061	1	2
+29506	Southeast Asia	Second Class	Camping & Hiking	Home Office	1	299.980011	105.7399979	0	0
+75778	Eastern Asia	Second Class	Sporting Goods	Home Office	1	327.75	138.4400024	1	2
+7453	Central America	Standard Class	Electronics	Corporate	4	127.9599991	47.79000092	0	0
+27014	South Asia	Standard Class	Camping & Hiking	Corporate	1	299.980011	25.07999992	1	1
+40383	US Center 	Standard Class	Women's Apparel	Consumer	1	50	3.609999895	0	0
+59820	Caribbean	Standard Class	Shop By Sport	Consumer	1	39.99000168	-13.43999958	1	2
+25504	South Asia	Standard Class	Electronics	Consumer	1	31.98999977	12.89999962	1	1
+57067	Central America	Standard Class	Shop By Sport	Corporate	2	79.98000336	20.17000008	0	-1
+68485	Western Europe	Standard Class	Camping & Hiking	Home Office	1	299.980011	91.79000092	1	2
+32030	West of USA 	Standard Class	Indoor/Outdoor Games	Home Office	1	49.97999954	-34.99000168	1	2
+40064	US Center 	Standard Class	Indoor/Outdoor Games	Corporate	4	199.9199982	73.47000122	1	1
+52666	Central America	Standard Class	Indoor/Outdoor Games	Consumer	5	249.8999939	77.93000031	0	-2
+46126	Southern Africa	Standard Class	Camping & Hiking	Corporate	1	299.980011	72.90000153	0	-2
+34211	US Center 	Second Class	Camping & Hiking	Consumer	1	299.980011	99.73999786	0	0
+47345	South Asia	Standard Class	Cardio Equipment	Home Office	5	499.9500122	211.4799957	1	2
+68249	Southern Europe	Standard Class	Indoor/Outdoor Games	Consumer	3	149.9400024	65.51999664	1	1
+26957	Southeast Asia	Second Class	Women's Apparel	Consumer	5	250	73.5	1	1
+35212	West of USA 	Standard Class	Indoor/Outdoor Games	Consumer	1	49.97999954	4.949999809	0	-1
+63651	Northern Europe	Same Day	Cleats	Consumer	5	299.9500122	142.5399933	0	0
+63254	Western Europe	Standard Class	Cleats	Corporate	4	239.9600067	110.5299988	1	1
+42765	Southern Europe	First Class	Tennis & Racquet	Corporate	1	44.99000168	8.550000191	1	1
+20274	Western Europe	Standard Class	Cardio Equipment	Home Office	2	199.9799957	39	1	1
+49400	Eastern Europe	Standard Class	Indoor/Outdoor Games	Consumer	4	199.9199982	-29.98999977	1	2
+65933	Western Europe	First Class	Shop By Sport	Corporate	5	199.9499969	10.80000019	1	1
+68372	Western Europe	Standard Class	Camping & Hiking	Home Office	1	299.980011	-118.2099991	0	-1
+7482	Central America	Second Class	Indoor/Outdoor Games	Consumer	3	149.9400024	34.43000031	1	1
+57415	Central America	First Class	Water Sports	Corporate	1	199.9900055	63.88000107	1	1
+34354	West of USA 	First Class	Fishing	Corporate	1	399.980011	105.5500031	0	1
+59784	Caribbean	Second Class	Men's Footwear	Corporate	1	129.9900055	57.33000183	1	3
+63433	Southern Europe	Standard Class	Cleats	Home Office	5	299.9500122	30.73999977	0	0
+64169	Western Europe	Standard Class	Women's Apparel	Consumer	2	100	28.38999939	1	1
+45276	Eastern Europe	Second Class	Indoor/Outdoor Games	Consumer	3	149.9400024	35.09000015	0	0
+22859	Oceania	Same Day	Women's Apparel	Consumer	5	250	4.949999809	1	1
+2260	Central America	First Class	Indoor/Outdoor Games	Consumer	1	49.97999954	-1.409999967	1	1
+75905	Southeast Asia	First Class	Sporting Goods	Corporate	1	327.75	152.6000061	1	1
+27468	Southeast Asia	Second Class	Indoor/Outdoor Games	Corporate	1	49.97999954	6.190000057	1	2
+46850	West Asia	Second Class	Fishing	Consumer	1	399.980011	31.68000031	1	4
+61125	South America	Standard Class	Men's Footwear	Consumer	1	129.9900055	8.18999958	1	2
+27505	Southeast Asia	Standard Class	Golf Balls	Home Office	4	79.95999908	36.08000183	1	2
+1394	Caribbean	Second Class	Shop By Sport	Corporate	5	199.9499969	19.65999985	1	3
+60473	Central America	Standard Class	Women's Apparel	Consumer	4	200	49.40000153	0	0
+35931	West of USA 	First Class	Women's Apparel	Corporate	4	200	87.41999817	1	1
+14272	Western Europe	Standard Class	Fishing	Consumer	1	399.980011	135.0299988	0	-1
+67751	Southern Europe	Second Class	Camping & Hiking	Consumer	1	299.980011	-36.36999893	0	0
+17669	Western Europe	Standard Class	Water Sports	Consumer	1	199.9900055	-489.5799866	1	1
+41073	US Center 	Standard Class	Women's Apparel	Corporate	1	50	-3.119999886	0	0
+3553	South America	Standard Class	Camping & Hiking	Consumer	1	299.980011	128.3000031	0	0
+28500	Eastern Asia	First Class	Women's Apparel	Consumer	3	150	45.34000015	1	1
+4252	Central America	Standard Class	Indoor/Outdoor Games	Consumer	4	199.9199982	59.13000107	0	-1
+22701	Southeast Asia	Standard Class	Water Sports	Corporate	1	199.9900055	5.940000057	0	-2
+41005	West of USA 	Standard Class	Cardio Equipment	Corporate	3	299.9700012	-72.58999634	1	2
+44372	Northern Europe	Same Day	Accessories	Corporate	5	124.9499969	51.72999954	1	1
+74527	Southeast Asia	Standard Class	Computers	Consumer	1	1500	407.3999939	0	-1
+23720	Eastern Asia	Standard Class	Women's Apparel	Corporate	5	250	91.30000305	1	2
+61811	Western Europe	Standard Class	Cleats	Consumer	1	59.99000168	17.23999977	0	-2
+56283	South America	Standard Class	Women's Apparel	Corporate	4	200	85.05000305	0	0
+27293	South Asia	First Class	Camping & Hiking	Consumer	1	299.980011	76.43000031	1	1
+38358	West of USA 	Standard Class	Baseball & Softball	Consumer	2	119.9800034	32.66999817	0	0
+55793	South America	Standard Class	Cleats	Home Office	1	59.99000168	-12.72000027	0	0
+14900	Western Europe	First Class	Cardio Equipment	Home Office	4	399.9599915	3.640000105	1	1
+64645	Northern Europe	Standard Class	Cardio Equipment	Consumer	5	499.9500122	27.71999931	1	2
+14157	Western Europe	Same Day	Cleats	Corporate	1	59.99000168	3.779999971	1	1
+20743	Eastern Asia	First Class	Indoor/Outdoor Games	Home Office	3	149.9400024	49.95999908	1	1
+4621	South America	First Class	Water Sports	Corporate	1	199.9900055	21.69000053	1	1
+15640	Western Europe	Second Class	Fishing	Consumer	1	399.980011	99.94000244	0	4
+51742	Central America	Second Class	Women's Apparel	Consumer	4	200	-12.5	0	1
+51301	South America	Second Class	Camping & Hiking	Consumer	1	299.980011	-113.3899994	0	0
+53999	Central America	Standard Class	Women's Apparel	Consumer	3	150	37.79999924	1	1
+6304	Caribbean	Standard Class	Women's Apparel	Consumer	3	150	44.63000107	1	1
+34746	West of USA 	Standard Class	Fishing	Consumer	1	399.980011	38.40000153	0	-2
+19869	Western Europe	Standard Class	Indoor/Outdoor Games	Corporate	5	249.8999939	60.43000031	1	1
+41549	West Asia	First Class	Boxing & MMA	Corporate	2	109.9400024	34.22000122	1	1
+1044	South America	Second Class	Indoor/Outdoor Games	Consumer	5	249.8999939	93.48999786	1	3
+66598	Western Europe	First Class	Fishing	Consumer	1	399.980011	25.98999977	1	1
+7205	Central America	Standard Class	Water Sports	Consumer	1	199.9900055	61.5	1	2
+58875	Central America	Second Class	Women's Apparel	Home Office	1	50	23.5	1	4
+18802	Western Europe	Second Class	Water Sports	Consumer	1	199.9900055	-37.20000076	1	1
+2719	South America	Same Day	Camping & Hiking	Consumer	1	299.980011	108.8899994	1	1
+12158	Western Europe	Standard Class	Shop By Sport	Consumer	4	159.9600067	76.02999878	0	0
+54701	South America	Standard Class	Water Sports	Consumer	1	199.9900055	78.72000122	0	-2
+18370	Western Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	45.04000092	1	2
+3594	Central America	Standard Class	Camping & Hiking	Consumer	1	299.980011	56.25	1	1
+36144	West of USA 	Standard Class	Men's Footwear	Consumer	1	129.9900055	38.22000122	1	1
+68145	Western Europe	Standard Class	Golf Gloves	Consumer	1	299.9899902	-85.80000305	1	2
+21303	Eastern Asia	Standard Class	Men's Footwear	Home Office	1	129.9900055	-180.1699982	0	0
+58068	Central America	Standard Class	Cleats	Corporate	2	119.9800034	46.43000031	0	0
+52373	Central America	First Class	Women's Apparel	Consumer	3	150	63.45000076	1	1
+42776	West Asia	Standard Class	Camping & Hiking	Corporate	1	299.980011	-176.0800018	0	-2
+15116	Western Europe	First Class	Hockey	Consumer	5	125	0	1	1
+54110	Central America	Standard Class	Water Sports	Consumer	1	199.9900055	63.88000107	1	2
+15393	Northern Europe	Standard Class	Men's Footwear	Home Office	1	129.9900055	10.81000042	0	0
+58878	South America	First Class	Men's Footwear	Consumer	1	129.9900055	47.27999878	1	1
+27925	Oceania	Standard Class	Women's Apparel	Corporate	3	150	65.48000336	1	2
+73571	Oceania	Standard Class	Video Games	Consumer	1	39.75	11.28999996	0	-2
+16029	Western Europe	Standard Class	Indoor/Outdoor Games	Corporate	1	49.97999954	-36.79999924	1	1
+59954	Caribbean	Same Day	Women's Apparel	Consumer	2	100	27.54999924	0	0
+28299	Eastern Asia	Standard Class	Cleats	Consumer	4	239.9600067	74.87000275	1	1
+62795	Western Europe	Second Class	Shop By Sport	Consumer	5	199.9499969	35.33000183	1	4
+68388	Southern Europe	First Class	Camping & Hiking	Consumer	1	299.980011	107.8000031	1	1
+34609	West of USA 	First Class	Cardio Equipment	Consumer	3	299.9700012	5.760000229	1	1
+29751	South Asia	Standard Class	Camping & Hiking	Consumer	1	299.980011	99.73999786	0	-2
+37881	South of  USA 	Standard Class	Indoor/Outdoor Games	Home Office	2	99.95999908	26.87000084	0	-2
+58162	Central America	First Class	Shop By Sport	Consumer	1	39.99000168	16.88999939	1	1
+12710	Northern Europe	Standard Class	Indoor/Outdoor Games	Consumer	2	99.95999908	23.22999954	1	2
+15499	Western Europe	First Class	Cleats	Corporate	4	239.9600067	92.48000336	1	1
+62672	Western Europe	Same Day	Fishing	Home Office	1	399.980011	129.1900024	1	1
+52353	South America	Standard Class	Indoor/Outdoor Games	Corporate	4	199.9199982	4	0	0
+60057	South America	Second Class	Hunting & Shooting	Consumer	1	99	27.71999931	1	1
+58036	South America	Standard Class	Water Sports	Consumer	1	199.9900055	-9.699999809	0	-2
+49189	Central Africa	Standard Class	Women's Apparel	Consumer	3	150	13.05000019	1	1
+67882	Western Europe	Standard Class	Shop By Sport	Consumer	2	79.98000336	30.0699997	0	-1
+36985	South of  USA 	Second Class	Cleats	Consumer	1	59.99000168	19.20000076	1	4
+47950	West Asia	Second Class	Shop By Sport	Consumer	2	79.98000336	25.19000053	1	4
+19499	Western Europe	Standard Class	Camping & Hiking	Corporate	1	299.980011	-79.66999817	1	1
+37761	South of  USA 	First Class	Shop By Sport	Consumer	1	39.99000168	-7.559999943	1	1
+46154	Eastern Europe	Same Day	Electronics	Home Office	5	159.9499969	62.95999908	1	1
+66115	Western Europe	Standard Class	Water Sports	Corporate	1	199.9900055	61.70999908	1	2
+15363	Western Europe	Standard Class	Men's Footwear	Home Office	1	129.9900055	13	0	0
+69795	Western Europe	Standard Class	Cameras 	Corporate	1	452.0400085	118.6600037	1	2
+70341	Southern Europe	Second Class	Children's Clothing	Home Office	1	357.1000061	86.59999847	0	0
+60232	Central America	First Class	Men's Footwear	Consumer	1	129.9900055	3.700000048	1	1
+7385	Caribbean	Standard Class	Cardio Equipment	Consumer	1	99.98999786	10.72999954	1	2
+20332	Oceania	Second Class	Lacrosse	Consumer	2	49.97999954	15.22000027	1	1
+38277	East of USA	Second Class	Fishing	Consumer	1	399.980011	37.20000076	1	1
+16168	Western Europe	Standard Class	Women's Apparel	Corporate	2	100	33.02999878	0	0
+37758	East of USA	Second Class	Camping & Hiking	Consumer	1	299.980011	133.2400055	1	2
+51728	South America	Same Day	Indoor/Outdoor Games	Consumer	1	49.97999954	4.739999771	0	0
+165	Central America	Standard Class	Men's Footwear	Consumer	1	129.9900055	61.09999847	1	2
+15031	Western Europe	Standard Class	Indoor/Outdoor Games	Consumer	3	149.9400024	18.90999985	0	-2
+16886	Western Europe	Standard Class	Cleats	Consumer	5	299.9500122	84.36000061	0	-2
+20757	Eastern Asia	Standard Class	Hockey	Corporate	3	75	8.31000042	0	-1
+18026	Northern Europe	First Class	Men's Footwear	Consumer	1	129.9900055	8.289999962	1	1
+50034	East Africa	First Class	Cardio Equipment	Consumer	4	399.9599915	141.0299988	1	1
+16966	Western Europe	Second Class	Fishing	Consumer	1	399.980011	-266.7999878	0	0
+5540	Central America	Standard Class	Girls' Apparel	Corporate	5	125	32.08000183	1	2
+34140	East of USA	Second Class	Water Sports	Consumer	1	199.9900055	53.93999863	1	4
+50843	West Africa	Standard Class	Boxing & MMA	Consumer	2	109.9400024	31.93000031	0	0
+42968	West Africa	Second Class	Women's Apparel	Home Office	3	150	46.0699997	1	2
+31219	Oceania	Standard Class	Fishing	Corporate	1	399.980011	41.13000107	1	1
+21352	Southeast Asia	Standard Class	Water Sports	Consumer	1	199.9900055	47.3199997	0	-1
+27990	Oceania	Standard Class	Shop By Sport	Consumer	3	119.9700012	34.00999832	1	2
+27344	Southeast Asia	Standard Class	Camping & Hiking	Home Office	1	299.980011	76.48999786	1	1
+66583	Western Europe	Standard Class	Water Sports	Consumer	1	199.9900055	-71.5	0	0
+15876	Southern Europe	Second Class	Men's Footwear	Consumer	1	129.9900055	40.56000137	0	0
+75638	Southeast Asia	Second Class	Pet Supplies	Consumer	1	84.40000153	35.09000015	1	2
+21882	Eastern Asia	First Class	Water Sports	Consumer	1	199.9900055	76	1	1
+4713	Central America	Standard Class	Cleats	Consumer	5	299.9500122	71.98999786	0	0
+973	Caribbean	Standard Class	Men's Footwear	Consumer	1	129.9900055	42.61999893	0	0
+29776	Southeast Asia	Standard Class	Camping & Hiking	Corporate	1	299.980011	108.8899994	0	-2
+27249	Southeast Asia	Standard Class	Indoor/Outdoor Games	Consumer	3	149.9400024	61.72000122	1	1
+67060	Southern Europe	Standard Class	Indoor/Outdoor Games	Corporate	3	149.9400024	-230.0800018	1	2
+74596	Oceania	First Class	Consumer Electronics	Consumer	1	252.8800049	114.7099991	1	1
+55874	Central America	Standard Class	Camping & Hiking	Consumer	1	299.980011	25.5	1	1
+9924	Central America	Same Day	Women's Apparel	Home Office	3	150	53.86999893	1	1
+55215	Caribbean	First Class	Camping & Hiking	Consumer	1	299.980011	134.9900055	1	1
+28124	Southeast Asia	Standard Class	Electronics	Consumer	1	44.99000168	3.269999981	1	1
+9925	Central America	First Class	Indoor/Outdoor Games	Corporate	1	49.97999954	14.39000034	0	1
+29639	Oceania	Standard Class	Fishing	Home Office	1	399.980011	40.3199997	1	1
+53738	Central America	Standard Class	Indoor/Outdoor Games	Consumer	4	199.9199982	14.53999996	0	0
+45999	West Asia	First Class	Men's Footwear	Consumer	1	129.9900055	-13.48999977	0	1
+96	South America	Second Class	Camping & Hiking	Corporate	1	299.980011	40.3199997	0	0
+44545	Southern Africa	Standard Class	Cleats	Home Office	4	239.9600067	24.89999962	1	2
+32371	West of USA 	Standard Class	Lacrosse	Consumer	1	24.98999977	-3.059999943	0	-2
+3595	South America	Standard Class	Baseball & Softball	Consumer	3	179.9700012	61.97999954	1	2
+59212	Central America	Standard Class	Men's Footwear	Consumer	1	129.9900055	31.94000053	0	-1
+31566	East of USA	Second Class	Fishing	Corporate	1	399.980011	186.1100006	0	0
+32666	West of USA 	Standard Class	Fishing	Consumer	1	399.980011	137.2100067	0	-2
+29242	Southeast Asia	First Class	Men's Footwear	Home Office	1	129.9900055	36.40000153	1	1
+59130	South America	Standard Class	Men's Footwear	Consumer	1	129.9900055	44.59000015	1	2
+63729	Western Europe	Standard Class	Water Sports	Home Office	1	199.9900055	-14.69999981	1	1
+31714	West of USA 	Standard Class	Indoor/Outdoor Games	Corporate	2	99.95999908	-61.86000061	1	1
+52380	South America	Second Class	Shop By Sport	Corporate	1	39.99000168	13.39000034	1	4
+60386	South America	Standard Class	Water Sports	Consumer	1	199.9900055	34.20000076	0	-2
+46135	Eastern Europe	Standard Class	Cleats	Consumer	3	179.9700012	-224.0599976	1	2
+8605	Caribbean	First Class	Girls' Apparel	Consumer	2	140	34.65000153	1	1
+62731	Northern Europe	Second Class	Cleats	Consumer	3	179.9700012	-4.050000191	0	0
+12669	Western Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	41.40000153	1	1
+31499	West of USA 	Second Class	Fishing	Home Office	1	399.980011	44.75	1	3
+7785	Central America	Second Class	Men's Footwear	Corporate	1	129.9900055	14.10000038	1	4
+17160	Northern Europe	Standard Class	Cardio Equipment	Consumer	5	499.9500122	232.7799988	1	2
+23289	South Asia	Standard Class	Cardio Equipment	Consumer	4	399.9599915	110.1600037	1	1
+7632	South America	Standard Class	Cardio Equipment	Consumer	2	199.9799957	50.68999863	0	-1
+46135	Eastern Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	47.15000153	1	2
+35179	West of USA 	First Class	Women's Apparel	Consumer	5	250	-31.25	1	1
+44973	Central Asia	Standard Class	Indoor/Outdoor Games	Consumer	1	49.97999954	-1.139999986	0	0
+13112	Western Europe	Second Class	Cardio Equipment	Corporate	4	399.9599915	163.1799927	1	1
+32141	West of USA 	Second Class	Cleats	Consumer	1	59.99000168	12.78999996	0	0
+29306	Oceania	Standard Class	Indoor/Outdoor Games	Consumer	3	149.9400024	46.18000031	0	-2
+49594	West Asia	First Class	Water Sports	Corporate	1	199.9900055	22.5	1	1
+1570	Central America	Standard Class	Indoor/Outdoor Games	Consumer	4	199.9199982	54.06000137	1	2
+46163	Central Africa	Standard Class	Cleats	Corporate	4	239.9600067	52.18999863	0	0
+1663	Caribbean	Standard Class	Water Sports	Consumer	1	199.9900055	89.27999878	0	0
+76992	South Asia	Standard Class	Women's Clothing	Corporate	1	215.8200073	50.5	0	-1
+1306	South America	Standard Class	Cardio Equipment	Consumer	4	399.9599915	98.38999939	0	-2
+3182	South America	Standard Class	Golf Balls	Corporate	3	53.97000122	0.970000029	0	-1
+16480	Western Europe	Standard Class	Cleats	Consumer	3	179.9700012	64.79000092	1	2
+54245	South America	Standard Class	Indoor/Outdoor Games	Consumer	2	99.95999908	23.23999977	1	2
+71764	Southeast Asia	Standard Class	Garden	Corporate	1	532.5800171	182.6900024	1	1
+43188	West Africa	First Class	Shop By Sport	Corporate	4	159.9600067	50.95000076	1	1
+59970	Central America	First Class	Cleats	Corporate	1	59.99000168	9.960000038	1	1
+1396	Caribbean	Standard Class	Indoor/Outdoor Games	Corporate	1	49.97999954	-36.63999939	0	-2
+55473	Central America	First Class	Indoor/Outdoor Games	Consumer	2	99.95999908	45.58000183	1	1
+12508	Southern Europe	Standard Class	Women's Apparel	Home Office	2	100	22.54999924	0	0
+2987	Central America	First Class	Cleats	Consumer	5	299.9500122	-3.440000057	1	1
+35094	South of  USA 	Standard Class	Shop By Sport	Consumer	5	199.9499969	74.77999878	1	1
+73543	Oceania	Standard Class	Video Games	Consumer	1	39.75	16.98999977	0	0
+63637	Western Europe	Second Class	Men's Footwear	Consumer	1	129.9900055	54.99000168	1	1
+16305	Western Europe	Second Class	Cleats	Consumer	4	239.9600067	103.6600037	1	4
+13155	Western Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	32.04000092	1	2
+21982	South Asia	First Class	Cleats	Home Office	5	299.9500122	92.55000305	1	1
+21900	Southeast Asia	Same Day	Fishing	Consumer	1	399.980011	161.9900055	1	1
+15289	Northern Europe	Same Day	Shop By Sport	Corporate	3	119.9700012	1.970000029	0	0
+33544	West of USA 	Standard Class	Camping & Hiking	Consumer	1	299.980011	68.87999725	1	1
+52647	South America	Standard Class	Cardio Equipment	Home Office	5	499.9500122	145.4900055	0	-1
+50482	West Asia	Standard Class	Cleats	Consumer	4	239.9600067	56.68999863	0	-1
+38371	US Center 	Second Class	Indoor/Outdoor Games	Consumer	4	199.9199982	47.5	0	0
+29978	Eastern Asia	First Class	Boxing & MMA	Consumer	1	54.97000122	5.539999962	1	1
+35026	East of USA	Second Class	Water Sports	Consumer	1	199.9900055	58.09999847	0	0
+20275	Northern Europe	Second Class	Cleats	Corporate	4	239.9600067	-332.5799866	1	4
+55381	Central America	Standard Class	Water Sports	Consumer	1	199.9900055	87.30000305	0	-2
+66313	Southern Europe	Second Class	Cardio Equipment	Consumer	1	99.98999786	-41.79999924	1	2
+42328	East Africa	Second Class	Water Sports	Corporate	1	199.9900055	93.05999756	1	2
+73550	Southeast Asia	Second Class	Video Games	Consumer	1	39.75	-7.949999809	1	4
+5062	Central America	Standard Class	Camping & Hiking	Corporate	1	299.980011	22.96999931	0	-1
+65507	Western Europe	Second Class	Water Sports	Consumer	1	199.9900055	96.04000092	1	1
+29295	Eastern Asia	Second Class	Cleats	Consumer	3	179.9700012	71.98999786	1	4
+42077	Central Asia	Standard Class	Water Sports	Corporate	1	199.9900055	28.21999931	0	-1
+16583	Western Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	51.47999954	0	0
+12563	Western Europe	Same Day	Men's Footwear	Corporate	1	129.9900055	12.86999989	0	0
+6698	South America	Standard Class	Water Sports	Consumer	1	199.9900055	-353.3800049	0	0
+50967	Southern Africa	Second Class	Men's Footwear	Consumer	1	129.9900055	46.79999924	1	1
+7221	Caribbean	Standard Class	Indoor/Outdoor Games	Corporate	3	149.9400024	36.74000168	0	-2
+8862	Central America	Second Class	Indoor/Outdoor Games	Consumer	2	99.95999908	17.59000015	1	1
+3139	Central America	Standard Class	Cardio Equipment	Home Office	2	199.9799957	0	1	1
+16447	Western Europe	Standard Class	Women's Apparel	Home Office	2	100	-34.63999939	0	-1
+9597	Central America	Standard Class	Camping & Hiking	Corporate	1	299.980011	-28.13999939	0	-1
+6539	South America	First Class	Cleats	Consumer	3	179.9700012	76.01999664	1	1
+28772	South Asia	Standard Class	Women's Apparel	Corporate	4	200	52	0	-1
+23511	Oceania	Standard Class	Fishing	Consumer	1	399.980011	-200.5899963	0	-2
+39048	South of  USA 	Same Day	Women's Apparel	Home Office	1	50	7.570000172	1	1
+64052	Northern Europe	Second Class	Water Sports	Consumer	1	199.9900055	42.5	1	1
+37709	South of  USA 	Standard Class	Water Sports	Home Office	1	199.9900055	52	1	1
+63616	Southern Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	37.3199997	0	-2
+60454	South America	Second Class	Camping & Hiking	Consumer	1	299.980011	86.38999939	1	3
+14699	Western Europe	First Class	Cleats	Home Office	4	239.9600067	83.15000153	1	1
+24646	Oceania	Standard Class	Fishing	Home Office	1	399.980011	156.7899933	0	-2
+65727	Southern Europe	Same Day	Camping & Hiking	Corporate	1	299.980011	73.12000275	0	0
+51048	Central Africa	Standard Class	Electronics	Consumer	2	95.98000336	-159.5700073	0	0
+16843	Western Europe	First Class	Fishing	Corporate	1	399.980011	110.8700027	1	1
+23162	Southeast Asia	First Class	Trade-In	Corporate	3	47.97000122	-69.08000183	1	1
+68671	Western Europe	Second Class	Indoor/Outdoor Games	Consumer	1	49.97999954	3.599999905	0	0
+5625	Central America	Standard Class	Cleats	Home Office	2	119.9800034	5.659999847	1	2
+131	Central America	Standard Class	Fishing	Home Office	1	399.980011	135.0299988	0	-2
+36883	East of USA	Standard Class	Fishing	Home Office	1	399.980011	179.9900055	0	0
+18124	Southern Europe	Standard Class	Fishing	Corporate	1	399.980011	94.08000183	1	1
+21924	South Asia	Standard Class	Fishing	Consumer	1	399.980011	122.6900024	1	1
+75590	Oceania	Second Class	Pet Supplies	Consumer	1	84.40000153	22.79000092	1	4
+60903	Central America	Second Class	Camping & Hiking	Home Office	1	299.980011	122.75	1	2
+74415	Eastern Asia	Second Class	Children's Clothing	Corporate	1	357.1000061	102.5199966	0	4
+56032	Central America	Standard Class	Women's Apparel	Corporate	1	50	-28	0	-1
+3666	Central America	First Class	Camping & Hiking	Home Office	1	299.980011	-53.29000092	1	1
+10327	Northern Europe	Standard Class	Cardio Equipment	Corporate	4	399.9599915	168.9400024	0	-1
+27984	Oceania	Standard Class	Water Sports	Consumer	1	199.9900055	-42.75	1	1
+5943	South America	Same Day	Camping & Hiking	Corporate	1	299.980011	113.1500015	1	1
+73335	South Asia	Standard Class	Toys	Consumer	1	11.53999996	-0.920000017	1	2
+5916	Central America	Standard Class	Fishing	Corporate	1	399.980011	170.5099945	0	-2
+34073	West of USA 	Standard Class	Water Sports	Consumer	1	199.9900055	63.70000076	0	0
+13675	Western Europe	Standard Class	Camping & Hiking	Consumer	1	299.980011	81.16999817	1	2
+29937	Southeast Asia	First Class	Cleats	Consumer	1	59.99000168	11.82999992	1	1
+36615	South of  USA 	Standard Class	Shop By Sport	Consumer	4	159.9600067	-93.88999939	1	2
+4660	South America	Standard Class	Shop By Sport	Corporate	2	79.98000336	-9.050000191	1	2
+56212	South America	Standard Class	Cleats	Home Office	1	59.99000168	-67.55999756	0	-1
+12781	Western Europe	First Class	Golf Apparel	Consumer	1	19.98999977	3.99000001	1	1
+77020	Southeast Asia	Standard Class	Women's Clothing	Consumer	1	215.8200073	21.53000069	1	2
+32889	West of USA 	Standard Class	Golf Gloves	Home Office	1	24.98999977	2.309999943	1	1
+31259	Oceania	Standard Class	Lacrosse	Corporate	3	74.97000122	6.300000191	1	1
+33817	US Center 	Standard Class	Tennis & Racquet	Corporate	3	134.9700012	42.09000015	0	-1
+18842	Western Europe	Standard Class	Cardio Equipment	Consumer	1	99.98999786	43.65000153	0	-1
+17538	Western Europe	First Class	Men's Footwear	Home Office	1	129.9900055	29.85000038	1	1
+67471	Western Europe	Standard Class	Water Sports	Consumer	1	199.9900055	4.25	0	-2
+3326	Caribbean	First Class	Cardio Equipment	Consumer	5	499.9500122	102.8899994	1	1
+53045	Central America	Standard Class	Fishing	Consumer	1	399.980011	129.3500061	1	2
+25154	Eastern Asia	First Class	Fishing	Consumer	1	399.980011	109.75	1	1
+36732	West of USA 	Standard Class	Camping & Hiking	Consumer	1	299.980011	91.33999634	0	-1
+54493	South America	Standard Class	Fishing	Consumer	1	399.980011	27.29999924	0	0
+32595	US Center 	Standard Class	Camping & Hiking	Corporate	1	299.980011	138.9100037	1	2
+34208	East of USA	First Class	Water Sports	Consumer	1	199.9900055	-126.7200012	1	1
+12109	Northern Europe	Standard Class	Indoor/Outdoor Games	Corporate	4	199.9199982	53.93000031	1	1
+24325	Oceania	Second Class	Fishing	Home Office	1	399.980011	164.6300049	1	4
+74506	Eastern Asia	Standard Class	Computers	Consumer	1	1500	524.4799805	0	-2
+37244	US Center 	Standard Class	Men's Footwear	Consumer	1	129.9900055	45.5	1	1
+28583	Eastern Asia	Standard Class	Shop By Sport	Consumer	4	159.9600067	-34.79000092	0	0
+45767	West Africa	Standard Class	Cardio Equipment	Corporate	5	499.9500122	8	0	-1
+3521	Caribbean	Standard Class	Cleats	Consumer	2	119.9800034	31.90999985	0	-2
+1502	South America	Standard Class	Camping & Hiking	Corporate	1	299.980011	94.48999786	0	-1
+23428	Oceania	Same Day	Indoor/Outdoor Games	Consumer	3	149.9400024	9.220000267	1	1
+43516	Southern Africa	Standard Class	Men's Footwear	Corporate	1	129.9900055	40.95000076	0	-2
+51520	Central America	Standard Class	Women's Apparel	Corporate	5	250	-125.0599976	0	2
+33764	South of  USA 	Standard Class	Indoor/Outdoor Games	Home Office	2	99.95999908	48.49000168	1	1
+31052	Oceania	Same Day	Indoor/Outdoor Games	Home Office	4	199.9199982	30.79000092	0	0
+39906	East of USA	Same Day	Women's Apparel	Corporate	4	200	85.54000092	1	1
+45359	Eastern Europe	Standard Class	Shop By Sport	Consumer	3	119.9700012	43.18999863	1	1
+509	Central America	Standard Class	Fishing	Consumer	1	399.980011	-627.1699829	1	1
+1971	South America	Standard Class	Cleats	Home Office	2	119.9800034	-91.18000031	0	-2
+31242	Oceania	Second Class	Shop By Sport	Consumer	3	119.9700012	44.81000137	1	1
+31867	East of USA	Standard Class	Men's Footwear	Consumer	1	129.9900055	-15.89000034	0	-1
+12458	Southern Europe	Second Class	Fishing	Consumer	1	399.980011	67.19999695	1	2
+56486	Central America	Same Day	Cleats	Home Office	3	179.9700012	36.45000076	1	1
+31395	US Center 	Standard Class	Cleats	Consumer	2	119.9800034	43.18999863	1	2
+54383	Central America	Second Class	Cleats	Consumer	2	119.9800034	42.61999893	1	2
+41577	West Asia	Standard Class	Men's Footwear	Consumer	1	129.9900055	39.97000122	0	-1
+64183	Northern Europe	Standard Class	Cleats	Consumer	5	299.9500122	25.92000008	0	0
+53849	Caribbean	Standard Class	Cleats	Consumer	1	59.99000168	28.21999931	1	1
+15289	Northern Europe	Same Day	Women's Apparel	Corporate	1	50	12.76000023	0	0
+61302	South America	Second Class	Cleats	Home Office	3	179.9700012	64.79000092	1	1
+23156	Southeast Asia	Standard Class	Cardio Equipment	Consumer	1	99.98999786	31.87000084	0	-2
+54927	Caribbean	Standard Class	Women's Apparel	Corporate	3	150	9.449999809	0	-1
+17785	Southern Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	58.5	1	2
+65678	Northern Europe	Standard Class	Cleats	Consumer	4	239.9600067	104.8600006	0	0
+27067	Eastern Asia	Second Class	Shop By Sport	Corporate	1	39.99000168	2.140000105	1	1
+3288	Central America	Standard Class	Fishing	Home Office	1	399.980011	-896.3599854	0	0
+62132	Western Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	42.25	0	-1
+66461	Southern Europe	Same Day	Men's Golf Clubs	Home Office	1	134.9900055	36.75	0	0
+10775	Northern Europe	Standard Class	Water Sports	Home Office	1	199.9900055	14.60999966	1	2
+17658	Northern Europe	Standard Class	Water Sports	Home Office	1	199.9900055	61.50999832	0	0
+48833	North Africa	Second Class	Men's Footwear	Consumer	1	129.9900055	58.02999878	1	2
+29449	South Asia	Same Day	Women's Apparel	Consumer	3	150	-367.2000122	1	1
+18185	Western Europe	Second Class	Camping & Hiking	Consumer	1	299.980011	85.48999786	1	4
+24145	South Asia	Standard Class	Women's Apparel	Consumer	2	100	30.36000061	0	2
+55630	Central America	Standard Class	Cleats	Corporate	4	239.9600067	106.5800018	1	2
+23561	Eastern Asia	Second Class	Cleats	Home Office	3	179.9700012	82.0699997	0	0
+53379	South America	Same Day	Indoor/Outdoor Games	Consumer	3	149.9400024	38.34999847	0	0
+45196	Western Europe	Standard Class	Shop By Sport	Consumer	1	39.99000168	16.37999916	0	-2
+11396	Northern Europe	Second Class	Women's Apparel	Consumer	5	250	-2.700000048	0	0
+58765	Central America	Same Day	Cardio Equipment	Consumer	5	499.9500122	-42.68000031	1	1
+8491	Central America	Standard Class	Water Sports	Consumer	1	199.9900055	56.34000015	0	-2
+48674	Eastern Europe	Second Class	Men's Footwear	Consumer	1	129.9900055	43.06000137	1	3
+68056	Western Europe	First Class	Fishing	Consumer	1	399.980011	172.7899933	1	1
+43849	Eastern Europe	First Class	Men's Footwear	Consumer	1	129.9900055	37.75	1	1
+66692	Western Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	35.61999893	0	-1
+66520	Southern Europe	Standard Class	Boxing & MMA	Consumer	3	269.9700012	112.7399979	1	2
+11709	Western Europe	Second Class	Fitness Accessories	Corporate	3	104.9700012	35.13000107	1	3
+5279	Central America	Second Class	Women's Apparel	Consumer	3	150	29.25	1	3
+38861	West of USA 	Standard Class	Cardio Equipment	Home Office	2	199.9799957	61.86999893	0	-2
+39993	South of  USA 	Standard Class	Indoor/Outdoor Games	Consumer	3	149.9400024	-376.5	0	0
+69984	Western Europe	Second Class	Children's Clothing	Corporate	1	357.1000061	3.569999933	1	3
+29075	Oceania	Same Day	Men's Footwear	Consumer	1	129.9900055	31.97999954	0	0
+52473	Central America	Standard Class	Water Sports	Consumer	1	199.9900055	34.65000153	0	0
+32989	East of USA	Standard Class	Men's Footwear	Corporate	1	129.9900055	10.30000019	1	1
+33186	East of USA	First Class	Fishing	Corporate	1	399.980011	-254.6300049	1	1
+60513	Central America	Standard Class	Fishing	Consumer	1	399.980011	56.3199997	0	0
+10465	Western Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	0	1	2
+50015	East Africa	Standard Class	Cleats	Consumer	4	239.9600067	-22.51000023	1	2
+8423	Central America	First Class	Women's Apparel	Consumer	1	50	21.38999939	1	1
+155	South America	Second Class	Cleats	Consumer	2	119.9800034	10.80000019	1	4
+67028	Western Europe	Standard Class	Cardio Equipment	Consumer	5	499.9500122	-115.4199982	0	0
+65497	Southern Europe	Second Class	Golf Apparel	Consumer	1	119.9899979	13.02000046	1	1
+60881	South America	Standard Class	Men's Footwear	Consumer	1	129.9900055	32.16999817	0	-2
+40245	West of USA 	Standard Class	Indoor/Outdoor Games	Consumer	5	249.8999939	72.47000122	1	2
+65524	Northern Europe	Standard Class	Cardio Equipment	Consumer	3	299.9700012	107.9899979	1	1
+27743	South Asia	Standard Class	Men's Footwear	Consumer	1	129.9900055	55.61000061	0	0
+68170	Western Europe	Second Class	Fishing	Corporate	1	399.980011	77.59999847	1	4
+40736	US Center 	First Class	Women's Apparel	Consumer	1	50	15.64999962	1	1
+3935	Central America	Standard Class	Cardio Equipment	Consumer	1	99.98999786	8.699999809	1	2
+55030	Central America	Standard Class	Fishing	Consumer	1	399.980011	68	1	2
+13139	Western Europe	Second Class	Cleats	Consumer	5	299.9500122	115.5999985	1	3
+11964	Western Europe	Standard Class	Accessories	Consumer	5	124.9499969	-12.96000004	1	1
+43909	East Africa	Second Class	Indoor/Outdoor Games	Consumer	2	99.95999908	1.639999986	1	3
+35488	US Center 	First Class	Camping & Hiking	Corporate	1	299.980011	-53.58000183	1	1
+13957	Western Europe	Standard Class	Cleats	Consumer	5	299.9500122	-71.38999939	0	-1
+7178	Central America	First Class	Indoor/Outdoor Games	Consumer	5	249.8999939	4.25	1	1
+19229	Western Europe	Standard Class	Shop By Sport	Consumer	4	159.9600067	7.440000057	1	1
+36307	East of USA	Second Class	Water Sports	Consumer	1	199.9900055	91.13999939	1	1
+1172	Caribbean	First Class	Cardio Equipment	Corporate	3	299.9700012	76.54000092	1	1
+16682	Northern Europe	Standard Class	Water Sports	Consumer	1	199.9900055	63.70000076	0	-1
+11525	Western Europe	Standard Class	Accessories	Consumer	3	74.97000122	5.059999943	1	2
+45856	West Africa	First Class	Cleats	Consumer	2	119.9800034	20.87999916	1	1
+33801	West of USA 	Standard Class	Accessories	Consumer	4	99.95999908	29.04000092	0	-2
+7023	Central America	Second Class	Fishing	Corporate	1	399.980011	163.1900024	1	2
+36895	East of USA	Standard Class	Women's Apparel	Consumer	5	250	16.87999916	1	2
+58749	Central America	Standard Class	Cleats	Corporate	4	239.9600067	82.34999847	1	1
+59320	Central America	Standard Class	Cleats	Consumer	3	179.9700012	37.41999817	1	2
+19320	Northern Europe	Standard Class	Women's Apparel	Home Office	3	150	36.27000046	1	2
+28147	Southeast Asia	First Class	Men's Footwear	Corporate	1	129.9900055	36.84999847	1	1
+47224	East Africa	Same Day	Women's Apparel	Consumer	1	50	12.60000038	0	0
+48366	Central Africa	Second Class	Cleats	Consumer	1	59.99000168	17.45999908	0	0
+48169	Eastern Europe	First Class	Electronics	Consumer	2	63.97999954	15.76000023	1	1
+53463	Central America	Standard Class	Cardio Equipment	Corporate	5	499.9500122	-682.4299927	0	0
+74281	Eastern Asia	Standard Class	CDs 	Consumer	1	11.28999996	5.309999943	0	-2
+9801	Central America	First Class	Indoor/Outdoor Games	Corporate	4	199.9199982	-45.90999985	1	1
+68457	Western Europe	First Class	Indoor/Outdoor Games	Corporate	1	49.97999954	11.25	1	1
+22388	Southeast Asia	First Class	Men's Footwear	Home Office	1	129.9900055	37.70000076	1	1
+67195	Western Europe	Second Class	Men's Footwear	Consumer	1	129.9900055	19.0699997	1	4
+65161	Northern Europe	First Class	Indoor/Outdoor Games	Corporate	2	99.95999908	-131.1199951	0	1
+62272	Northern Europe	Second Class	Women's Apparel	Consumer	5	250	3.75	1	1
+8008	South America	Standard Class	Women's Apparel	Consumer	1	50	23.03000069	0	0
+18661	Western Europe	First Class	Fishing	Consumer	1	399.980011	186.2299957	1	1
+62828	Northern Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	52.61999893	0	0
+23887	Southeast Asia	Standard Class	Fishing	Consumer	1	399.980011	-509.9700012	0	-1
+68384	Western Europe	First Class	Women's Apparel	Corporate	3	150	45.68000031	1	1
+42701	West Africa	Standard Class	Camping & Hiking	Consumer	1	299.980011	127.4899979	0	-2
+67172	Northern Europe	Second Class	Indoor/Outdoor Games	Corporate	2	99.95999908	23.98999977	1	1
+31889	US Center 	Standard Class	Women's Apparel	Consumer	4	200	-2.25999999	1	1
+38667	US Center 	Standard Class	Women's Apparel	Home Office	5	250	17.05999947	0	-1
+31810	West of USA 	Standard Class	Shop By Sport	Home Office	4	159.9600067	32.79000092	1	2
+50280	West Asia	First Class	Tennis & Racquet	Corporate	4	179.9600067	42.11000061	0	1
+4445	Central America	First Class	Indoor/Outdoor Games	Consumer	4	199.9199982	40.47999954	1	1
+1745	Central America	Standard Class	Men's Footwear	Consumer	1	129.9900055	-84.97000122	1	2
+23536	Oceania	Standard Class	Women's Apparel	Corporate	5	250	99	0	-2
+167	Central America	Second Class	Water Sports	Corporate	1	199.9900055	60.45000076	1	1
+37293	East of USA	Standard Class	Water Sports	Home Office	1	199.9900055	55.09999847	0	0
+6530	Central America	Standard Class	Cleats	Consumer	1	59.99000168	14.55000019	1	2
+37434	South of  USA 	Standard Class	Fishing	Consumer	1	399.980011	23.80999947	1	1
+35840	US Center 	Standard Class	Men's Footwear	Consumer	1	129.9900055	39.91999817	1	2
+50154	West Asia	Standard Class	Shop By Sport	Consumer	4	120	8.659999847	1	1
+21613	South Asia	Standard Class	Cleats	Consumer	4	239.9600067	41.38999939	0	0
+65081	Northern Europe	Second Class	Fishing	Corporate	1	399.980011	188.1499939	0	0
+29067	Eastern Asia	Second Class	Cardio Equipment	Home Office	5	499.9500122	187.4799957	1	1
+45052	East Africa	Standard Class	Indoor/Outdoor Games	Corporate	4	199.9199982	29.5699997	0	-1
+49360	Eastern Europe	Second Class	Men's Footwear	Consumer	1	129.9900055	-21.57999992	1	4
+57430	Central America	Standard Class	Indoor/Outdoor Games	Consumer	3	149.9400024	20.47999954	1	2
+34254	East of USA	Standard Class	Fishing	Consumer	1	399.980011	129.3500061	1	1
+36340	West of USA 	Standard Class	Indoor/Outdoor Games	Consumer	1	49.97999954	22.79000092	1	2
+26130	Southeast Asia	Standard Class	Fishing	Home Office	1	399.980011	130.4900055	1	2
+61501	South America	Standard Class	Women's Apparel	Consumer	5	250	-39.81000137	0	-2
+17349	Western Europe	Second Class	Men's Footwear	Corporate	1	129.9900055	15.10999966	1	3
+41266	East of USA	Same Day	Women's Apparel	Corporate	1	50	13.52000046	0	0
+74939	South Asia	Standard Class	Crafts	Consumer	1	461.480011	188.8399963	1	1
+11530	Northern Europe	Standard Class	Indoor/Outdoor Games	Consumer	2	99.95999908	29.04000092	1	2
+20747	Eastern Asia	First Class	Shop By Sport	Home Office	2	79.98000336	7.840000153	1	1
+18556	Western Europe	Standard Class	Fishing	Home Office	1	399.980011	147.4100037	0	-2
+25648	Oceania	Standard Class	Fishing	Consumer	1	399.980011	111.9899979	0	0
+38175	US Center 	First Class	Cardio Equipment	Corporate	4	399.9599915	13.27999973	1	1
+25400	Eastern Asia	Standard Class	Fishing	Corporate	1	399.980011	94.08000183	1	2
+1946	South America	Standard Class	Cardio Equipment	Home Office	1	99.98999786	-73.29000092	0	-2
+51252	West Asia	First Class	Indoor/Outdoor Games	Home Office	2	99.95999908	45.47999954	1	1
+7630	Central America	Standard Class	Fishing	Home Office	1	399.980011	150.3899994	1	2
+37978	East of USA	Standard Class	Cleats	Corporate	3	179.9700012	-108.0400009	0	0
+12330	Western Europe	Standard Class	Fishing	Corporate	1	399.980011	188.1499939	0	2
+38960	South of  USA 	Standard Class	Women's Apparel	Home Office	3	150	15.59000015	1	2
+49308	Eastern Europe	Standard Class	Girls' Apparel	Home Office	1	39.99000168	18.79999924	0	0
+18368	Southern Europe	Same Day	Cleats	Corporate	2	119.9800034	27.45000076	0	0
+46239	South Asia	Second Class	Trade-In	Consumer	3	65.97000122	3.99000001	1	3
+4611	South America	Second Class	Indoor/Outdoor Games	Consumer	5	249.8999939	80.72000122	0	0
+70448	Southern Europe	Second Class	Children's Clothing	Corporate	1	357.1000061	30.17000008	1	2
+60808	Central America	Second Class	Water Sports	Consumer	1	199.9900055	93.09999847	0	2
+1775	Central America	Second Class	Women's Apparel	Consumer	5	250	95.44999695	1	4
+49748	West Asia	Standard Class	Men's Footwear	Consumer	1	129.9900055	-18.01000023	0	0
+10893	Western Europe	Standard Class	Shop By Sport	Consumer	3	119.9700012	56.38999939	0	0
+14938	Western Europe	First Class	Water Sports	Home Office	1	199.9900055	52.5	1	1
+37063	US Center 	Standard Class	Cleats	Corporate	5	299.9500122	3.24000001	0	0
+27371	Eastern Asia	Same Day	Cleats	Consumer	5	299.9500122	129.5800018	1	1
+15064	Western Europe	Standard Class	Camping & Hiking	Consumer	1	299.980011	108.8899994	1	1
+43093	West Africa	Same Day	Women's Apparel	Consumer	5	250	68.51000214	0	0
+67010	Western Europe	Second Class	Shop By Sport	Consumer	1	199.9900055	56.43999863	1	4
+60923	Central America	Second Class	Indoor/Outdoor Games	Corporate	4	199.9199982	8.25	1	2
+17200	Western Europe	Second Class	Golf Balls	Consumer	5	89.94999695	-14.65999985	1	4
+22465	Southeast Asia	Standard Class	Men's Footwear	Consumer	1	129.9900055	31.94000053	1	2
+50773	Canada	Standard Class	Cleats	Consumer	2	119.9800034	-22.79999924	0	0
+16168	Western Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	-14.25	0	0
+32561	US Center 	Standard Class	Indoor/Outdoor Games	Home Office	4	199.9199982	12.22000027	0	-2
+9126	South America	Standard Class	Men's Footwear	Corporate	1	129.9900055	63.70000076	0	-2
+14107	Western Europe	Standard Class	Fishing	Corporate	1	399.980011	75.19999695	0	-1
+2396	Central America	Second Class	Fishing	Corporate	1	399.980011	118.2900009	0	0
+42844	West Asia	Standard Class	Women's Apparel	Corporate	4	200	63.24000168	1	1
+62180	Southern Europe	Same Day	Cleats	Home Office	3	179.9700012	37.43000031	1	1
+70434	Southern Europe	Standard Class	Children's Clothing	Home Office	1	357.1000061	160.6999969	1	1
+63758	Western Europe	Standard Class	Men's Footwear	Home Office	1	129.9900055	60.52000046	0	0
+48516	East Africa	Same Day	Indoor/Outdoor Games	Corporate	4	199.9199982	46.47999954	0	0
+67655	Western Europe	Standard Class	Cardio Equipment	Consumer	2	199.9799957	-139.5800018	1	2
+55541	Central America	First Class	Camping & Hiking	Home Office	1	299.980011	78.73999786	1	1
+67891	Western Europe	Standard Class	Women's Apparel	Consumer	3	150	-29.70000076	0	-2
+59585	Central America	Second Class	Cleats	Consumer	5	299.9500122	-18.67000008	1	4
+14922	Southern Europe	Standard Class	Baseball & Softball	Consumer	2	69.98000336	-0.980000019	0	-1
+36915	West of USA 	Standard Class	Fishing	Corporate	1	399.980011	178.3500061	1	2
+49192	West Africa	Standard Class	Camping & Hiking	Consumer	1	299.980011	75.65000153	0	-1
+13566	Northern Europe	Second Class	Cleats	Consumer	3	179.9700012	11.0699997	0	0
+38095	US Center 	First Class	Water Sports	Corporate	1	199.9900055	-10.46000004	1	1
+14844	Western Europe	Standard Class	Fishing	Corporate	1	399.980011	197.9900055	1	1
+22029	Southeast Asia	First Class	Fishing	Consumer	1	399.980011	115.9899979	1	1
+11380	Northern Europe	Standard Class	Fishing	Home Office	1	399.980011	104.8300018	1	2
+39886	East of USA	Second Class	Men's Footwear	Home Office	1	129.9900055	6.960000038	0	0
+54959	South America	Second Class	Indoor/Outdoor Games	Corporate	1	49.97999954	14.28999996	1	3
+75564	Eastern Asia	Second Class	Pet Supplies	Corporate	1	84.40000153	-130.5700073	1	3
+43213	Central Africa	Standard Class	Cardio Equipment	Home Office	5	499.9500122	19.39999962	0	0
+7022	South America	First Class	Men's Footwear	Consumer	1	129.9900055	2.160000086	1	1
+23747	Oceania	Standard Class	Women's Apparel	Consumer	2	100	47	0	-1
+13506	Southern Europe	Standard Class	Women's Apparel	Home Office	5	250	76.90000153	0	-2
+25834	Oceania	Same Day	Women's Apparel	Corporate	1	50	20.34000015	0	0
+52813	Central America	Standard Class	Men's Footwear	Consumer	1	129.9900055	28.38999939	0	0
+75085	Oceania	First Class	DVDs	Corporate	1	164.3800049	12.72999954	1	1
+66315	Northern Europe	Second Class	Water Sports	Consumer	1	199.9900055	-86.44999695	1	4
+76113	Southeast Asia	Standard Class	Toys	Corporate	1	11.53999996	5.539999962	0	0
+12048	Western Europe	Standard Class	Indoor/Outdoor Games	Corporate	3	149.9400024	69.80000305	0	0
+43592	South Asia	Standard Class	Cleats	Corporate	4	239.9600067	79.79000092	0	-1
+246	Central America	Second Class	Men's Footwear	Corporate	1	129.9900055	39.97000122	0	0
+57963	Central America	Standard Class	Cleats	Consumer	2	119.9800034	40.34000015	0	0
+38097	West of USA 	First Class	Golf Apparel	Consumer	5	99.94999695	8.520000458	1	1
+55026	Central America	First Class	Cardio Equipment	Corporate	2	199.9799957	30.60000038	0	1
+51926	South America	Same Day	Shop By Sport	Consumer	5	199.9499969	83.98000336	1	1
+31064	Oceania	Second Class	Indoor/Outdoor Games	Home Office	2	99.95999908	44.40000153	1	3
+27982	Oceania	Standard Class	Indoor/Outdoor Games	Home Office	3	149.9400024	-26.98999977	0	-1
+19810	Western Europe	Standard Class	Women's Apparel	Consumer	5	250	103.4000015	1	2
+1822	Central America	First Class	Shop By Sport	Home Office	3	119.9700012	-80.62000275	1	1
+35587	West of USA 	Second Class	Men's Footwear	Corporate	1	129.9900055	19.88999939	1	1
+29220	South Asia	Standard Class	Camping & Hiking	Consumer	1	299.980011	114.7399979	1	2
+39950	West of USA 	Standard Class	Fishing	Corporate	1	399.980011	0	1	2
+18737	Western Europe	Second Class	Shop By Sport	Consumer	1	39.99000168	10.5	1	1
+51334	Central America	Standard Class	Shop By Sport	Consumer	2	79.98000336	23.11000061	1	1
+32436	US Center 	Standard Class	Women's Apparel	Home Office	1	50	4.800000191	0	-2
+26877	Southeast Asia	Standard Class	Cardio Equipment	Corporate	4	399.9599915	57.36999893	0	-1
+62788	Western Europe	First Class	Indoor/Outdoor Games	Corporate	2	99.95999908	10.17000008	0	1
+881	Caribbean	Standard Class	Women's Apparel	Home Office	4	200	46.16999817	0	-2
+40886	US Center 	Second Class	Water Sports	Home Office	1	199.9900055	0	0	0
+10831	Northern Europe	Second Class	Indoor/Outdoor Games	Consumer	3	149.9400024	20.29000092	0	0
+41024	East of USA	Second Class	Fishing	Corporate	1	399.980011	171.1100006	1	3
+69407	Southern Europe	First Class	Cameras 	Consumer	1	452.0400085	105.7799988	1	1
+57102	Central America	First Class	Women's Apparel	Home Office	4	200	27	1	1
+47769	East Africa	Standard Class	Women's Apparel	Corporate	4	200	85.54000092	1	1
+24392	Southeast Asia	Standard Class	Cleats	Corporate	2	119.9800034	42.29000092	0	-1
+40547	US Center 	Standard Class	Men's Footwear	Corporate	1	129.9900055	20.12999916	0	-1
+12524	Western Europe	Second Class	Women's Apparel	Corporate	5	250	120	1	3
+57312	South America	First Class	Shop By Sport	Consumer	4	159.9600067	9.600000381	1	1
+57951	South America	Second Class	Lacrosse	Corporate	3	299.9700012	136.6999969	0	0
+66054	Northern Europe	Standard Class	Indoor/Outdoor Games	Consumer	1	49.97999954	15.36999989	1	1
+34937	East of USA	Standard Class	Fishing	Home Office	1	399.980011	40.68000031	0	-1
+19980	Western Europe	First Class	Fishing	Consumer	1	399.980011	127.3899994	1	1
+43045	Western Europe	First Class	Fishing	Home Office	1	399.980011	175.9900055	1	1
+64243	Northern Europe	Standard Class	Indoor/Outdoor Games	Home Office	4	199.9199982	51.8199997	0	0
+25371	Southeast Asia	Standard Class	Electronics	Home Office	1	31.98999977	0.349999994	0	-2
+31464	US Center 	Second Class	Fitness Accessories	Corporate	5	174.9499969	78.09999847	1	3
+56348	Central America	First Class	Water Sports	Corporate	1	199.9900055	-129.1900024	1	1
+52397	Caribbean	Standard Class	Men's Footwear	Consumer	1	129.9900055	24.19000053	0	-1
+57894	Central America	First Class	Women's Apparel	Home Office	4	200	-117.8000031	1	1
+74369	South Asia	Second Class	Children's Clothing	Consumer	1	357.1000061	114.3099976	1	3
+5094	Caribbean	Standard Class	Camping & Hiking	Corporate	1	299.980011	112.8499985	1	1
+33435	East of USA	First Class	Indoor/Outdoor Games	Consumer	3	149.9400024	-85.01999664	1	1
+16233	Northern Europe	Standard Class	Cleats	Consumer	1	59.99000168	14.69999981	0	0
+68623	Northern Europe	Standard Class	Men's Footwear	Corporate	1	129.9900055	52.86999893	0	0
+48822	Western Europe	First Class	Electronics	Home Office	3	83.97000122	27.43000031	1	1
+21489	Oceania	Standard Class	Cardio Equipment	Consumer	4	399.9599915	-185.8999939	1	1
+52227	South America	First Class	Fishing	Corporate	1	399.980011	117.5899963	1	1
+13085	Southern Europe	Second Class	Camping & Hiking	Corporate	1	299.980011	82.63999939	1	4
+10253	South America	Second Class	Fishing	Consumer	1	399.980011	37.97000122	1	2
+58584	Central America	Standard Class	Fishing	Consumer	1	399.980011	106.5899963	1	1
+73860	South Asia	Standard Class	Women's Clothing	Corporate	1	215.8200073	54.49000168	1	2
+50927	Central Asia	First Class	Fishing	Corporate	1	399.980011	-569.9699707	1	1
+51453	Caribbean	Second Class	Women's Apparel	Consumer	4	200	53.29999924	1	2
+50362	West Africa	Standard Class	Shop By Sport	Consumer	1	39.99000168	4.900000095	0	-1
+32261	East of USA	Standard Class	Cleats	Corporate	4	239.9600067	72.09999847	0	-2
+18865	Southern Europe	First Class	Cleats	Consumer	3	179.9700012	-105.6399994	1	1
+51263	North Africa	Standard Class	Camping & Hiking	Corporate	1	299.980011	43.65000153	0	0
+9327	Caribbean	Same Day	Shop By Sport	Consumer	4	159.9600067	48.70999908	0	0
+13431	Northern Europe	Standard Class	Men's Footwear	Home Office	1	129.9900055	-81.20999908	0	-2
+23038	Southeast Asia	First Class	Fishing	Corporate	1	399.980011	-274.3900146	1	1
+57759	Central America	Second Class	Water Sports	Home Office	1	199.9900055	48.59999847	1	3
+14813	Southern Europe	First Class	Fishing	Home Office	1	399.980011	161.9900055	1	1
+2616	South America	Standard Class	Women's Apparel	Consumer	3	150	42.20000076	0	-2
+58137	Central America	Standard Class	Indoor/Outdoor Games	Home Office	1	49.97999954	17.43000031	0	-1
+66013	Western Europe	Second Class	Cleats	Consumer	5	299.9500122	28.12000084	1	2
+9165	Caribbean	Standard Class	Men's Footwear	Consumer	1	129.9900055	-95.70999908	1	2
+60882	South America	Standard Class	Women's Apparel	Corporate	2	100	-6.599999905	0	-1
+63156	Western Europe	Standard Class	Men's Footwear	Consumer	1	129.9900055	42.93999863	0	-2
+76761	South Asia	Standard Class	Video Games	Consumer	1	39.75	10.63000011	0	-2
+25006	Southeast Asia	Standard Class	Women's Apparel	Consumer	1	50	13.85999966	0	-2
+49775	North Africa	First Class	Camping & Hiking	Corporate	1	299.980011	76.54000092	1	1
+41997	West Asia	Second Class	Indoor/Outdoor Games	Corporate	1	49.97999954	4.96999979	1	1
+13352	Northern Europe	Standard Class	Women's Apparel	Corporate	4	200	18.75	0	-1
+10281	South America	Second Class	Men's Footwear	Corporate	1	129.9900055	-282.730011	0	0
+43786	South Asia	Standard Class	Cardio Equipment	Consumer	5	150	5.099999905	0	-2
+24856	Southeast Asia	Standard Class	Cleats	Home Office	1	59.99000168	26.20000076	0	-2
+12868	Western Europe	Standard Class	Fishing	Corporate	1	399.980011	102.0500031	0	0
+46689	Central Africa	Standard Class	Fishing	Corporate	1	399.980011	111.9899979	1	1
+30288	Oceania	Second Class	Men's Footwear	Consumer	1	129.9900055	45.29999924	1	2
+56657	South America	Standard Class	Shop By Sport	Consumer	4	159.9600067	48.5699997	0	-1
+66094	Northern Europe	Standard Class	Boxing & MMA	Consumer	1	89.98999786	39.33000183	1	1
+66627	Western Europe	Second Class	Indoor/Outdoor Games	Home Office	4	199.9199982	49.25999832	1	1
+59003	South America	Second Class	Men's Footwear	Consumer	1	129.9900055	39.54000092	1	2
+41191	US Center 	Second Class	Fishing	Corporate	1	399.980011	116.1900024	0	0
+31112	Oceania	Second Class	Men's Footwear	Consumer	1	129.9900055	49.13999939	1	1
+57653	Caribbean	Second Class	Men's Footwear	Home Office	1	129.9900055	43.5	1	2
+53388	South America	Standard Class	Indoor/Outdoor Games	Consumer	1	49.97999954	5.25	0	0
+35643	East of USA	Standard Class	Shop By Sport	Consumer	3	119.9700012	58.20000076	0	0
+69793	Western Europe	Standard Class	Cameras 	Corporate	1	452.0400085	39.38000107	0	0
+28326	Eastern Asia	First Class	Men's Footwear	Corporate	1	129.9900055	31.20000076	1	1
+17285	Western Europe	Standard Class	Water Sports	Consumer	1	199.9900055	1.940000057	1	2
+41955	Canada	Standard Class	Indoor/Outdoor Games	Consumer	5	249.8999939	35.06000137	1	2
+49798	Eastern Europe	First Class	Electronics	Home Office	4	207.9600067	19.73999977	1	1
+29471	Eastern Asia	First Class	Cardio Equipment	Home Office	5	499.9500122	-149.9900055	1	1
+56918	Central America	Standard Class	Cleats	Consumer	2	119.9800034	55.29000092	0	0
+34628	US Center 	Second Class	Fishing	Consumer	1	399.980011	-282.0899963	1	2
+13368	Western Europe	Second Class	Indoor/Outdoor Games	Consumer	4	199.9199982	63.33000183	1	2
+53600	South America	Standard Class	Indoor/Outdoor Games	Home Office	1	49.97999954	5.25	1	2
+53834	Caribbean	Second Class	Cardio Equipment	Home Office	1	99.98999786	10.51000023	1	3
+21437	Eastern Asia	Same Day	Cardio Equipment	Consumer	3	299.9700012	66.29000092	1	1
+14380	Northern Europe	First Class	Cardio Equipment	Corporate	4	399.9599915	171.0599976	1	1
+3719	South America	Standard Class	Men's Footwear	Home Office	1	129.9900055	5.150000095	1	1
+60188	Central America	First Class	Shop By Sport	Consumer	4	159.9600067	65.83999634	1	1

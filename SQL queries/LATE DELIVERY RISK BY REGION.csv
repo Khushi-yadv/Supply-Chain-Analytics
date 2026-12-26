@@ -1,0 +1,23 @@
+order_region	total_orders	late_orders	late_pct	avg_delay_days
+Northern Europe	15	12	80	1.93
+Southern Europe	14	11	78.57	1.64
+Western Europe	35	27	77.14	1.57
+South Asia	23	16	69.57	0.96
+Southern Africa	6	4	66.67	1
+Eastern Europe	3	2	66.67	1
+Southeast Asia	14	8	57.14	0.57
+Central Africa	7	4	57.14	1.43
+South America	31	17	54.84	0.42
+West Africa	22	11	50	0.41
+Central Asia	2	1	50	-0.5
+Central America	47	23	48.94	0.57
+North Africa	21	10	47.62	0.62
+Caribbean	11	5	45.45	0.45
+East Africa	12	5	41.67	-0.42
+Eastern Asia	22	9	40.91	0.32
+Oceania	25	9	36	0.4
+West of USA 	8	2	25	1
+US Center 	6	1	16.67	0.67
+West Asia	14	2	14.29	-0.14
+East of USA	3	0	0	-1.33
+Canada	3	0	0	1.33

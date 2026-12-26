@@ -1,0 +1,16 @@
+customer_segment	order_region	total_orders	late_pct
+Consumer	Central Africa	825	60.12
+Corporate	US Center 	1722	59.12
+Corporate	West Asia	1783	59.11
+Corporate	East Africa	486	58.85
+Consumer	South of  USA 	2154	58.26
+Home Office	Eastern Europe	675	57.93
+Home Office	West of USA 	1437	57.76
+Corporate	Central Africa	548	57.66
+Home Office	Southeast Asia	1846	57.26
+Home Office	Southern Africa	215	57.21
+Corporate	South Asia	2328	56.96
+Home Office	Western Europe	4637	56.91
+Home Office	East of USA	1261	56.62
+Home Office	US Center 	997	56.37
+Home Office	South Asia	1457	56.28

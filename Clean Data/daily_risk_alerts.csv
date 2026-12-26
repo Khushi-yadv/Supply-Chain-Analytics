@@ -1,0 +1,184 @@
+order_id	order_region	shipping_mode	category_name	customer_segment	predicted_late_probability
+14055	Southern Europe	First Class	Golf Apparel	Consumer	0.951422897
+47632	North Africa	First Class	Indoor/Outdoor Games	Corporate	0.949010056
+37906	East of USA	First Class	Cleats	Home Office	0.947495872
+56541	Central America	First Class	Cleats	Corporate	0.947450038
+10423	Southern Europe	First Class	Cardio Equipment	Consumer	0.947253225
+14995	Southern Europe	First Class	Golf Balls	Consumer	0.947036868
+68192	Southern Europe	First Class	Cleats	Corporate	0.945677043
+22956	Southeast Asia	First Class	Water Sports	Corporate	0.945316688
+38407	East of USA	First Class	Indoor/Outdoor Games	Home Office	0.945161976
+16945	Northern Europe	First Class	Electronics	Consumer	0.943692766
+15869	Western Europe	First Class	Cleats	Consumer	0.943613437
+42830	West Asia	First Class	Water Sports	Corporate	0.94344745
+11052	Northern Europe	First Class	Cleats	Consumer	0.943383827
+45173	East Africa	First Class	Fishing	Consumer	0.943214032
+32641	East of USA	First Class	Camping & Hiking	Corporate	0.943210835
+1017	Caribbean	First Class	Cardio Equipment	Home Office	0.94318131
+49893	Central Asia	First Class	Women's Apparel	Corporate	0.942857113
+66342	Northern Europe	First Class	Fishing	Consumer	0.942093911
+22219	South Asia	First Class	Cleats	Consumer	0.941882759
+44595	North Africa	First Class	Women's Apparel	Consumer	0.941856251
+41816	North Africa	First Class	Fishing	Consumer	0.941202262
+52286	South America	First Class	Indoor/Outdoor Games	Consumer	0.941132753
+42095	North Africa	First Class	Women's Apparel	Consumer	0.940893437
+14614	Northern Europe	First Class	Women's Apparel	Corporate	0.940801255
+72421	South Asia	First Class	Men's Clothing	Corporate	0.94010677
+42677	Eastern Europe	First Class	Cardio Equipment	Consumer	0.939821417
+41818	South Asia	First Class	Indoor/Outdoor Games	Home Office	0.939694641
+38868	South of  USA 	First Class	Cleats	Home Office	0.939529994
+66602	Northern Europe	First Class	Cleats	Corporate	0.939302941
+19103	Western Europe	First Class	Cleats	Consumer	0.939011345
+68192	Southern Europe	First Class	Indoor/Outdoor Games	Corporate	0.938465491
+44909	East Africa	First Class	Women's Apparel	Consumer	0.938434477
+31776	East of USA	First Class	Water Sports	Home Office	0.937537544
+26886	Oceania	First Class	Shop By Sport	Corporate	0.937364855
+45030	West Africa	First Class	Women's Apparel	Consumer	0.936833408
+39930	East of USA	First Class	Cleats	Corporate	0.936321167
+29264	Southeast Asia	First Class	Baseball & Softball	Corporate	0.936181855
+19216	Southern Europe	First Class	Shop By Sport	Corporate	0.935905798
+12232	Western Europe	First Class	Cleats	Consumer	0.935808997
+54196	Caribbean	First Class	Fishing	Home Office	0.935664853
+59744	Caribbean	First Class	Men's Footwear	Home Office	0.935203893
+60943	Central America	First Class	Men's Footwear	Consumer	0.934972518
+15239	Western Europe	First Class	Women's Apparel	Consumer	0.934436661
+32693	East of USA	First Class	Women's Apparel	Consumer	0.934066154
+71365	Western Europe	First Class	Crafts	Consumer	0.933849857
+979	Caribbean	First Class	Women's Apparel	Corporate	0.933456168
+23859	Southeast Asia	First Class	Cleats	Consumer	0.932952386
+34772	US Center 	First Class	Cleats	Consumer	0.932947304
+47881	Central Africa	First Class	Women's Apparel	Consumer	0.932645694
+55362	Caribbean	First Class	Electronics	Home Office	0.932307636
+47067	South Asia	First Class	Cardio Equipment	Consumer	0.932138533
+21687	Southeast Asia	First Class	Indoor/Outdoor Games	Consumer	0.931830179
+5995	Central America	First Class	Women's Apparel	Consumer	0.931584385
+53418	Central America	First Class	Men's Footwear	Consumer	0.931439652
+59192	Central America	First Class	Women's Apparel	Consumer	0.930884045
+7907	Caribbean	First Class	Fishing	Consumer	0.930590136
+15982	Northern Europe	First Class	Women's Apparel	Corporate	0.930406686
+29567	Eastern Asia	First Class	Men's Footwear	Corporate	0.93010844
+52142	Caribbean	First Class	Women's Apparel	Consumer	0.929879613
+29564	Eastern Asia	First Class	Golf Gloves	Corporate	0.929231751
+26009	Southeast Asia	First Class	Fishing	Consumer	0.928429921
+11794	Western Europe	First Class	Cleats	Consumer	0.926566051
+56451	South America	First Class	Shop By Sport	Consumer	0.923768661
+28181	Southeast Asia	First Class	Cleats	Consumer	0.923764734
+6551	Central America	First Class	Electronics	Corporate	0.923730395
+33685	West of USA 	First Class	Fishing	Consumer	0.922357475
+63631	Western Europe	First Class	Shop By Sport	Home Office	0.922074551
+59652	South America	First Class	Fishing	Home Office	0.920972519
+25333	Oceania	First Class	Cleats	Corporate	0.913557076
+9501	South America	First Class	Women's Apparel	Consumer	0.906223238
+26667	Oceania	First Class	Camping & Hiking	Home Office	0.903282639
+38142	West of USA 	First Class	Indoor/Outdoor Games	Consumer	0.902459047
+43701	North Africa	First Class	Cardio Equipment	Consumer	0.895224117
+57621	Caribbean	First Class	Women's Apparel	Corporate	0.890927331
+65844	Western Europe	First Class	Women's Golf Clubs	Consumer	0.871996523
+12988	Western Europe	Second Class	Golf Gloves	Corporate	0.828417919
+63828	Western Europe	Second Class	Shop By Sport	Corporate	0.80015312
+43350	East Africa	Second Class	Trade-In	Consumer	0.788474218
+37480	South of  USA 	Second Class	Men's Footwear	Consumer	0.785168811
+43138	West Africa	Second Class	Men's Footwear	Corporate	0.783781932
+24663	Eastern Asia	Second Class	Cleats	Consumer	0.781916298
+27219	Eastern Asia	Second Class	Shop By Sport	Consumer	0.780231551
+49651	North Africa	Second Class	Camping & Hiking	Corporate	0.779027615
+16702	Western Europe	Second Class	Fishing	Consumer	0.778507654
+61937	Western Europe	Second Class	Fishing	Consumer	0.778308897
+23843	South Asia	Second Class	Cleats	Consumer	0.777399569
+47789	North Africa	Second Class	Camping & Hiking	Consumer	0.777276244
+22933	Oceania	Second Class	Cleats	Corporate	0.776407183
+67651	Western Europe	Second Class	Fishing	Corporate	0.776148418
+51127	Eastern Europe	Second Class	Cleats	Corporate	0.775825651
+63535	Southern Europe	Second Class	Cleats	Consumer	0.775023068
+73608	South Asia	Second Class	Video Games	Home Office	0.772731014
+22317	Southeast Asia	Second Class	Electronics	Consumer	0.772141499
+16624	Western Europe	Second Class	Fishing	Home Office	0.771839331
+26223	South Asia	Second Class	Cleats	Consumer	0.771317511
+20398	Eastern Asia	Second Class	Shop By Sport	Corporate	0.771304008
+1683	Central America	Second Class	Shop By Sport	Consumer	0.771290455
+50597	Canada	Second Class	Cleats	Corporate	0.771077168
+25244	South Asia	Second Class	Cleats	Corporate	0.770675334
+4287	Caribbean	Second Class	Shop By Sport	Consumer	0.77056309
+53662	Caribbean	Second Class	Shop By Sport	Consumer	0.770348882
+27065	Oceania	Second Class	Cardio Equipment	Corporate	0.770326308
+66199	Western Europe	Second Class	Water Sports	Consumer	0.770324338
+3649	Caribbean	Second Class	Cleats	Home Office	0.770033428
+12103	Western Europe	Second Class	Water Sports	Consumer	0.76978422
+50457	Canada	Second Class	Water Sports	Consumer	0.769461088
+74094	Southeast Asia	Second Class	Baby 	Corporate	0.76944215
+66979	Western Europe	Second Class	Indoor/Outdoor Games	Consumer	0.768989776
+62228	Southern Europe	Second Class	Water Sports	Consumer	0.768826868
+1520	Central America	Second Class	Fishing	Consumer	0.768427426
+32008	South of  USA 	Second Class	Men's Footwear	Corporate	0.767657594
+17342	Western Europe	Second Class	Girls' Apparel	Consumer	0.767539848
+42349	West Africa	Second Class	Women's Apparel	Consumer	0.766856794
+25103	South Asia	Second Class	Cleats	Corporate	0.766762898
+27184	Southeast Asia	Second Class	Cardio Equipment	Consumer	0.766603033
+33848	South of  USA 	Second Class	Camping & Hiking	Corporate	0.766600659
+45947	North Africa	Second Class	Cleats	Consumer	0.766407188
+43164	West Africa	Second Class	Cleats	Consumer	0.766339713
+30414	Oceania	Second Class	Camping & Hiking	Home Office	0.766212549
+20991	Eastern Asia	Second Class	Camping & Hiking	Consumer	0.765993973
+63054	Southern Europe	Second Class	Camping & Hiking	Home Office	0.765227566
+478	South America	Second Class	Water Sports	Corporate	0.765164915
+4584	Central America	Second Class	Men's Footwear	Home Office	0.764245316
+58485	Central America	Second Class	Indoor/Outdoor Games	Corporate	0.76422921
+6137	Central America	Second Class	Cardio Equipment	Home Office	0.763790992
+15529	Western Europe	Second Class	Water Sports	Home Office	0.763159278
+64615	Western Europe	Second Class	Men's Footwear	Home Office	0.762923104
+43862	West Asia	Second Class	Cardio Equipment	Consumer	0.762135927
+36230	West of USA 	Second Class	Cleats	Consumer	0.761981672
+43312	Central Africa	Second Class	Men's Footwear	Consumer	0.761718831
+35082	East of USA	Second Class	Shop By Sport	Consumer	0.761445803
+40003	East of USA	Second Class	Shop By Sport	Home Office	0.761152053
+27606	Oceania	Second Class	Cleats	Consumer	0.761027957
+17048	Western Europe	Second Class	Indoor/Outdoor Games	Corporate	0.760655934
+59793	South America	Second Class	Men's Footwear	Corporate	0.760346383
+40350	West of USA 	Second Class	Fishing	Home Office	0.760151123
+38100	West of USA 	Second Class	Women's Apparel	Home Office	0.760112913
+54888	Central America	Second Class	Men's Footwear	Consumer	0.759302713
+43100	Canada	Second Class	Women's Apparel	Home Office	0.759124628
+20917	Oceania	Second Class	Cardio Equipment	Consumer	0.759030235
+32450	West of USA 	Second Class	Men's Footwear	Corporate	0.75900946
+40167	West of USA 	Second Class	Camping & Hiking	Consumer	0.758939927
+1082	Central America	Second Class	Water Sports	Consumer	0.758663859
+38624	West of USA 	Second Class	Camping & Hiking	Corporate	0.758617765
+63894	Western Europe	Second Class	Women's Apparel	Consumer	0.758613169
+39536	South of  USA 	Second Class	Cleats	Home Office	0.758536047
+47736	West Asia	Second Class	Indoor/Outdoor Games	Consumer	0.758406086
+66454	Western Europe	Second Class	Kids' Golf Clubs	Consumer	0.758287808
+46686	Central Africa	Second Class	Cleats	Consumer	0.75770169
+25029	Eastern Asia	Second Class	Men's Footwear	Corporate	0.756881288
+58372	Central America	Second Class	Men's Footwear	Consumer	0.755989582
+29742	Oceania	Second Class	Women's Apparel	Consumer	0.755586573
+34181	West of USA 	Second Class	Golf Balls	Consumer	0.755235672
+62073	Northern Europe	Second Class	Men's Footwear	Consumer	0.754983934
+42395	North Africa	Second Class	Water Sports	Home Office	0.754916365
+3349	South America	Second Class	Cleats	Consumer	0.7546106
+55516	Central America	Second Class	Water Sports	Consumer	0.752992632
+43800	West Asia	Second Class	Cardio Equipment	Home Office	0.752685091
+27969	South Asia	Second Class	Men's Footwear	Home Office	0.75245481
+27546	Southeast Asia	Second Class	Cleats	Home Office	0.752147068
+55505	South America	Second Class	Cleats	Consumer	0.751045754
+15673	Northern Europe	Second Class	Cleats	Consumer	0.750487802
+51461	Central America	Second Class	Men's Footwear	Consumer	0.750328795
+70678	Western Europe	Second Class	Computers	Consumer	0.750031401
+72397	South Asia	Second Class	Men's Clothing	Consumer	0.747301248
+51460	Central America	Second Class	Women's Apparel	Corporate	0.747165751
+71515	Western Europe	Second Class	DVDs	Consumer	0.746670346
+29950	Southeast Asia	Second Class	Indoor/Outdoor Games	Corporate	0.746393668
+55859	South America	Second Class	Cardio Equipment	Home Office	0.746352464
+7363	Central America	Second Class	Women's Apparel	Consumer	0.745945787
+3086	South America	Second Class	Cleats	Consumer	0.745848146
+6740	Central America	Second Class	Fishing	Consumer	0.745401033
+53265	Caribbean	Second Class	Women's Apparel	Consumer	0.743546495
+38329	East of USA	Second Class	Water Sports	Consumer	0.741721179
+35622	East of USA	Second Class	Men's Footwear	Consumer	0.740892123
+6474	South America	Second Class	Cardio Equipment	Home Office	0.740485412
+36681	East of USA	Second Class	Men's Footwear	Consumer	0.739967803
+45296	West Africa	Second Class	Cleats	Consumer	0.738364166
+35240	East of USA	Second Class	Women's Apparel	Consumer	0.737550518
+3079	Central America	Second Class	Water Sports	Corporate	0.734340912
+52291	South America	Second Class	Water Sports	Consumer	0.733722918
+10277	South America	Second Class	Women's Apparel	Home Office	0.729463113
+38836	West of USA 	Second Class	Accessories	Consumer	0.713936502
